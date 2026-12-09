@@ -27,10 +27,10 @@ author:
   name             : "B. Berk Oran"
   pronouns         : "he/him"  
   bio              : "Research Assistant at Bartın Univ. | PhD Student in ELT at Anadolu Univ. | Fulbright FLTA Alum @ Ole Miss"
-  location         : "Bartın, Türkiye"
-  employer         : "Bartın University"
+  location         : 
+  employer         : 
   uri              : # URL
-  email            : "b.berkoran@gmail.com | boran@bartin.edu.tr" 
+  email            : "boran@bartin.edu.tr" 
 
   # Academic websites
   academia         : # URL
@@ -42,7 +42,7 @@ author:
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/profile/Berk-Oran?ev=hdr_xprf"
   scopus           : # URL
   zotero           : # URL
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/b-berk-oran-a9b047176/"
+  linkedin         : "b-berk-oran-a9b047176/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
