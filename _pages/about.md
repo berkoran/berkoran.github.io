@@ -5,10 +5,11 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+lang: en
+translation: /tr/
 ---
 <img src="/images/illustration.webp" alt="" class="home-illustration illo-light">
 <img src="/images/illustration-dark.webp" alt="" class="home-illustration illo-dark">
-<img src="/images/cat.webp" alt="" class="home-cat">
 
 I am a Research Assistant in the Department of Translation and Interpreting at Bartın University and a PhD student in English Language Teaching at Anadolu University. 
 
