@@ -41,12 +41,11 @@ author_profile: true
 <div class="contact-grid">
 
   <div class="contact-card">
-    <p class="contact-eyebrow">Get in touch</p>
-    <h2>Contact</h2>
-    <p class="contact-name">B. Berk Oran</p>
-    <p>Research Assistant &amp; PhD Student</p>
-    <p>Bartın University</p>
-    <p>Department of Translation and Interpreting</p>
+    <p class="contact-eyebrow">Location</p>
+    <h2>Office</h2>
+    <p>Bartın University, Kutlubey Campus</p>
+    <p>Faculty of Humanities and Social Sciences</p>
+    <p>3rd Floor, Office 336</p>
     <p>Bartın, Türkiye</p>
     <div class="contact-block">
       <p class="contact-name">Email</p>
