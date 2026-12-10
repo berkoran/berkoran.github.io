@@ -1,0 +1,37 @@
+---
+layout: archive
+title: "Yayınlar"
+permalink: /tr/yayinlar/
+author_profile: true
+lang: tr
+translation: /publications/
+---
+
+{% include base_path %}
+
+{% if site.publication_category %}
+  {% for category in site.publication_category  %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        {% case category[0] %}
+          {% when 'manuscripts' %}{% assign cat_title = 'Makaleler' %}
+          {% when 'chapters' %}{% assign cat_title = 'Kitap Bölümleri' %}
+          {% when 'conferences' %}{% assign cat_title = 'Bildiriler' %}
+          {% when 'theses' %}{% assign cat_title = 'Yüksek Lisans Tezi' %}
+          {% else %}{% assign cat_title = category[1].title %}
+        {% endcase %}
+        <h2>{{ cat_title }}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
