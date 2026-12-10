@@ -7,6 +7,7 @@ translation: /
 ---
 <img src="/images/illustration.webp" alt="" class="home-illustration illo-light">
 <img src="/images/illustration-dark.webp" alt="" class="home-illustration illo-dark">
+<img src="/images/cat.webp" alt="" class="title-cat">
 
 Bartın Üniversitesi İngilizce Mütercim ve Tercümanlık Bölümü'nde araştırma görevlisiyim ve Anadolu Üniversitesi'nde İngiliz Dili Eğitimi alanında doktora yapıyorum.
 
