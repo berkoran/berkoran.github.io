@@ -29,6 +29,10 @@ author_profile: true
   .contact-form button:disabled { opacity: 0.6; cursor: default; }
   .contact-status { margin-top: 1rem; font-size: 0.95em; }
   .contact-hp { display: none; }
+  .contact-map { margin-top: 1.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(127, 127, 127, 0.25); line-height: 0; }
+  .contact-map iframe { width: 100%; height: 230px; border: 0; }
+  .contact-map-link { margin-top: 0.5rem !important; font-size: 0.85em; }
+  html[data-theme="dark"] .contact-map iframe { filter: invert(90%) hue-rotate(180deg); }
   html[data-theme="dark"] .contact-eyebrow { color: #8EA8FF; }
   html[data-theme="dark"] .contact-form input:focus,
   html[data-theme="dark"] .contact-form textarea:focus { border-color: #8EA8FF; }
@@ -41,7 +45,6 @@ author_profile: true
 <div class="contact-grid">
 
   <div class="contact-card">
-    <p class="contact-eyebrow">Location</p>
     <h2>Office</h2>
     <p>Bartın University, Kutlubey Campus</p>
     <p>Faculty of Humanities and Social Sciences</p>
@@ -51,10 +54,13 @@ author_profile: true
       <p class="contact-name">Email</p>
       <p><a href="mailto:boran@bartin.edu.tr">boran@bartin.edu.tr</a></p>
     </div>
+    <div class="contact-map">
+      <iframe src="https://maps.google.com/maps?q=Bart%C4%B1n%20%C3%9Cniversitesi%20Kutlubey%20Yerle%C5%9Fkesi&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Bartın University Kutlubey Campus"></iframe>
+    </div>
+    <p class="contact-map-link"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bart%C4%B1n%20%C3%9Cniversitesi%20Kutlubey%20Yerle%C5%9Fkesi" target="_blank" rel="noopener">Open in Google Maps</a></p>
   </div>
 
   <div class="contact-card">
-    <p class="contact-eyebrow">Message</p>
     <h2>Send a Message</h2>
     <form class="contact-form" id="contact-form">
       <input type="hidden" name="access_key" value="8c461ca6-ab9f-4d23-accd-fcb7efe24e05">
