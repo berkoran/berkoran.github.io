@@ -82,9 +82,57 @@ h1, h2, h3, h4, h5, h6,
   line-height: 1.6;
 }
 
+/* About Me timeline */
+.cv-item {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: 1rem;
+  margin-bottom: 1.2em;
+  line-height: 1.6;
+}
+.cv-date {
+  opacity: 0.65;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  .cv-item {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+}
+
 /* Dark mode: near-black */
 html[data-theme="dark"] {
   --global-bg-color: #121212;
   --global-footer-bg-color: #0A0A0A;
   --global-border-color: #2A2A2A;
   --global-text-color: #E5E7EB;
+  --global-link-color: #8EA8FF;
+  --global-link-color-hover: #B4C4FF;
+  --global-link-color-visited: #8EA8FF;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .greedy-nav {
+  background-color: #121212 !important;
+}
+
+html[data-theme="dark"] .page__footer {
+  background-color: #0A0A0A !important;
+}
+
+html[data-theme="dark"] .page__content a,
+html[data-theme="dark"] .pub-abstract summary {
+  color: #8EA8FF !important;
+}
+
+html[data-theme="dark"] .greedy-nav a,
+html[data-theme="dark"] .author__urls a {
+  color: #E5E7EB !important;
+}
+
+/* White "bo" mark in dark mode */
+html[data-theme="dark"] .page__footer-copyright img {
+  filter: brightness(0) invert(1);
+}
