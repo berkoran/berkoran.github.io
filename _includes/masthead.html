@@ -24,28 +24,30 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
-          </li>
         </ul>
         <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
         <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
-    {% if page.translation %}
-    <div class="lang-toggle">
-      {% if page.lang == 'tr' %}
-        <a href="{{ base_path }}{{ page.translation }}" hreflang="en" title="Switch to English" aria-label="Switch to English">
-          <img class="flag" src="{{ base_path }}/images/flag-us.svg" alt="English">
-          <img class="flag flag-current" src="{{ base_path }}/images/flag-tr.svg" alt="Türkçe">
-        </a>
-      {% else %}
-        <a href="{{ base_path }}{{ page.translation }}" hreflang="tr" title="Türkçeye geç" aria-label="Türkçeye geç">
-          <img class="flag flag-current" src="{{ base_path }}/images/flag-us.svg" alt="English">
-          <img class="flag" src="{{ base_path }}/images/flag-tr.svg" alt="Türkçe">
-        </a>
+    <div class="masthead__tools">
+      <div id="theme-toggle" class="masthead__tool">
+        <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
+      </div>
+      {% if page.translation %}
+      <div class="lang-toggle">
+        {% if page.lang == 'tr' %}
+          <a href="{{ base_path }}{{ page.translation }}" hreflang="en" title="Switch to English" aria-label="Switch to English">
+            <img class="flag" src="{{ base_path }}/images/flag-us.svg" alt="English">
+            <img class="flag flag-current" src="{{ base_path }}/images/flag-tr.svg" alt="Türkçe">
+          </a>
+        {% else %}
+          <a href="{{ base_path }}{{ page.translation }}" hreflang="tr" title="Türkçeye geç" aria-label="Türkçeye geç">
+            <img class="flag flag-current" src="{{ base_path }}/images/flag-us.svg" alt="English">
+            <img class="flag" src="{{ base_path }}/images/flag-tr.svg" alt="Türkçe">
+          </a>
+        {% endif %}
+      </div>
       {% endif %}
     </div>
-    {% endif %}
   </div>
 </div>
