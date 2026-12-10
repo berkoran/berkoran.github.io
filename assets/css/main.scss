@@ -304,11 +304,24 @@ html[data-theme="dark"] .logo-dark {
   display: block !important;
 }
 
-/* Language toggle (flags) in the menu bar */
+/* Language toggle (flags) on the right side of the top bar */
+.masthead__inner-wrap {
+  display: flex;
+  align-items: center;
+}
+.masthead__menu {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.lang-toggle {
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
 .lang-toggle a {
-  display: flex !important;
+  display: flex;
   align-items: center;
   gap: 6px;
+  text-decoration: none;
 }
 .lang-toggle .flag {
   width: 21px;
