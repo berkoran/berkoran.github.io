@@ -38,12 +38,14 @@
 ;
 
 /* Custom fonts */
-html, body, .page__content, .author__bio, .page__footer {
-  font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
+html, body, p, li, .page__content, .author__bio, .page__footer,
+.sidebar, .author__urls, .author__urls a, .author__urls li,
+.page__footer-copyright, .page__footer-follow {
+  font-family: "Inter", -apple-system, "Segoe UI", sans-serif !important;
 }
 
 h1, h2, h3, h4, h5, h6,
 .page__title, .author__name, .site-title,
 .masthead, .greedy-nav a, .archive__item-title {
-  font-family: "Lexend", "Inter", sans-serif;
+  font-family: "Lexend", "Inter", sans-serif !important;
 }
