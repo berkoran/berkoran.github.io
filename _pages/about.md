@@ -1,17 +1,18 @@
 ---
 permalink: /
-title: "Welcome!"
+title: "/ˈwɛlkəm/"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+<img src="/images/illustration.webp" alt="" class="home-illustration">
 
 I am a Research Assistant in the Department of Translation and Interpreting at Bartın University and a PhD student in English Language Teaching at Anadolu University. 
 
 I hold a BA and an MA in English Language Teaching from Bursa Uludağ University. 
 
-In 2025–2026 Academic Year, I was a Fulbright grantee at the University of Mississippi through the Foreign Language Teaching Assistant (FLTA) program. I served as the Turkish instructor and completed courses in the Second Language Studies PhD program in the Department of Modern Languages.
+In the 2025–2026 academic year, I was a Fulbright grantee at the University of Mississippi through the Foreign Language Teaching Assistant (FLTA) program. I served as the Turkish instructor and completed courses in the Second Language Studies PhD program in the Department of Modern Languages.
 
 ## Research Interests
 
