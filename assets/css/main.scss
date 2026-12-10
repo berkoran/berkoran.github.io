@@ -180,11 +180,19 @@ html[data-theme="dark"] .ri-num {
 
 /* Publications: smaller and calmer */
 .archive h2 {
-  font-size: 1.2em !important;
+  font-size: 1.15rem !important;
   margin-top: 1.8em;
 }
-.archive__item-title {
-  font-size: 1em !important;
+.archive__item {
+  font-size: 0.85rem !important;
+  line-height: 1.6;
+  margin-bottom: 1.6em;
+}
+.archive__item * {
+  font-size: inherit !important;
+}
+.archive__item .archive__item-title {
+  font-size: 1rem !important;
   line-height: 1.4;
   margin-bottom: 0.3em;
 }
@@ -193,12 +201,6 @@ html[data-theme="dark"] .ri-num {
   text-decoration: none !important;
   pointer-events: none;
 }
-.archive__item p,
-.archive__item-excerpt {
-  font-size: 0.85em !important;
-  line-height: 1.6;
+.archive__item p {
   margin-bottom: 0.4em;
-}
-.archive__item {
-  margin-bottom: 1.6em;
 }
