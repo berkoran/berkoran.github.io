@@ -6,7 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<img src="/images/illustration.webp" alt="" class="home-illustration">
+<img src="/images/illustration.webp" alt="" class="home-illustration illo-light">
+<img src="/images/illustration-dark.webp" alt="" class="home-illustration illo-dark">
 
 I am a Research Assistant in the Department of Translation and Interpreting at Bartın University and a PhD student in English Language Teaching at Anadolu University. 
 
