@@ -36,3 +36,14 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Custom fonts */
+html, body, .page__content, .author__bio, .page__footer {
+  font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page__title, .author__name, .site-title,
+.masthead, .greedy-nav a, .archive__item-title {
+  font-family: "Lexend", "Inter", sans-serif;
+}
