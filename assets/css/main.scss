@@ -302,3 +302,28 @@ html[data-theme="dark"] .logo-light {
 html[data-theme="dark"] .logo-dark {
   display: block !important;
 }
+
+/* Language toggle (flags) in the menu bar */
+.lang-toggle a {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+}
+.lang-toggle .flag {
+  width: 21px;
+  height: 14px;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(127, 127, 127, 0.3);
+  opacity: 0.35;
+  filter: grayscale(60%);
+  transition: opacity 0.15s, filter 0.15s;
+}
+.lang-toggle .flag-current {
+  opacity: 1;
+  filter: none;
+}
+.lang-toggle a:hover .flag {
+  opacity: 1;
+  filter: none;
+}
