@@ -237,3 +237,74 @@ html[data-theme="dark"] .ri-num {
     display: block !important;
   }
 }
+
+/* Meme cat next to the illustration */
+.home-cat {
+  display: none;
+}
+@media (min-width: 1280px) {
+  .home-cat {
+    display: block;
+    position: fixed;
+    right: 268px;
+    bottom: 90px;
+    width: 60px;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+/* Affiliations on the home page */
+.aff-group {
+  margin-bottom: 1.6rem;
+}
+.aff-label {
+  font-family: "Lexend", sans-serif;
+  font-size: 0.75em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin: 0 0 0.7rem;
+}
+.aff-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem 2rem;
+}
+.aff-logos a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  color: inherit !important;
+}
+.aff-cap {
+  font-size: 0.75em;
+  line-height: 1.2;
+  opacity: 0.7;
+  text-align: center;
+  max-width: 130px;
+}
+.aff-logos img {
+  display: block;
+  height: 48px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  transition: transform 0.15s;
+}
+.aff-logos a:hover img {
+  transform: translateY(-2px);
+}
+.logo-dark {
+  display: none !important;
+}
+html[data-theme="dark"] .logo-light {
+  display: none !important;
+}
+html[data-theme="dark"] .logo-dark {
+  display: block !important;
+}
