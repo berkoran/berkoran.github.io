@@ -14,3 +14,5 @@ main:
     url: /publications/
   - title: "CV"
     url: /files/Oran_CV.pdf
+  - title: "Contact"
+    url: /contact/
