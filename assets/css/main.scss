@@ -49,3 +49,42 @@ h1, h2, h3, h4, h5, h6,
 .masthead, .greedy-nav a, .archive__item-title {
   font-family: "Lexend", "Inter", sans-serif !important;
 }
+
+/* Publications list */
+.pub-heading {
+  margin-top: 2em;
+  font-size: 1.25em;
+}
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+}
+.pub-list li {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 1em;
+  line-height: 1.6;
+}
+
+/* Abstract toggle */
+.pub-abstract {
+  text-indent: 0;
+  margin-top: 0.4em;
+  font-size: 0.9em;
+}
+.pub-abstract summary {
+  cursor: pointer;
+  color: #2B4BE0;
+  font-family: "Lexend", sans-serif;
+}
+.pub-abstract p {
+  margin: 0.5em 0 0;
+  line-height: 1.6;
+}
+
+/* Dark mode: near-black */
+html[data-theme="dark"] {
+  --global-bg-color: #121212;
+  --global-footer-bg-color: #0A0A0A;
+  --global-border-color: #2A2A2A;
+  --global-text-color: #E5E7EB;
