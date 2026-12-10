@@ -2,6 +2,8 @@
 permalink: /aboutme/
 title: "About Me"
 author_profile: true
+lang: en
+translation: /tr/hakkimda/
 ---
 
 <h2 class="pub-heading">Education</h2>
