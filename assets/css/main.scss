@@ -304,18 +304,33 @@ html[data-theme="dark"] .logo-dark {
   display: block !important;
 }
 
-/* Language toggle (flags) on the right side of the top bar */
+/* Right side of the top bar: theme switch + language flags */
 .masthead__inner-wrap {
-  display: flex;
+  display: flex !important;
+  flex-wrap: nowrap !important;
   align-items: center;
 }
 .masthead__menu {
+  float: none !important;
+  width: auto !important;
   flex: 1 1 auto;
   min-width: 0;
 }
-.lang-toggle {
+.masthead__tools {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
   flex-shrink: 0;
   margin-left: 1rem;
+}
+.masthead__tools #theme-toggle button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+  font-size: 1.1em;
+  line-height: 1;
 }
 .lang-toggle a {
   display: flex;
