@@ -2,6 +2,8 @@
 permalink: /contact/
 title: "Contact"
 author_profile: true
+lang: en
+translation: /tr/iletisim/
 ---
 
 <style>
