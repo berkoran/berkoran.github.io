@@ -1,14 +1,23 @@
 <!-- Render the citation if supplied -->
+{% if page.lang == 'tr' %}
+  {% assign cite_label = "Kaynak gösterimi:" %}
+  {% assign paper_label = "Metni görüntüle" %}
+  {% assign slides_label = "Sunumu görüntüle" %}
+{% else %}
+  {% assign cite_label = "Cite as:" %}
+  {% assign paper_label = "View Paper" %}
+  {% assign slides_label = "View Slides" %}
+{% endif %}
 {% if include.citation %}
-<p class="pub-cite">Cite as: {{ include.citation }}</p>
+<p class="pub-cite">{{ cite_label }} {{ include.citation }}</p>
 {% endif %}
 <!-- Create the variable so it exists in the event there is no citation -->
 {% assign block = "" %}
 {% if include.paperurl %}
-{% capture block %}{{ block }}<a href="{{ include.paperurl }}">View Paper</a> | {% endcapture %}
+{% capture block %}{{ block }}<a href="{{ include.paperurl }}">{{ paper_label }}</a> | {% endcapture %}
 {% endif %}
 {% if include.slidesurl %}
-{% capture block %}{{ block }}<a href="{{ include.slidesurl }}">View Slides</a> | {% endcapture %}
+{% capture block %}{{ block }}<a href="{{ include.slidesurl }}">{{ slides_label }}</a> | {% endcapture %}
 {% endif %}
 {% if include.bibtexurl %}
 {% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">BibTeX</a> | {% endcapture %}
