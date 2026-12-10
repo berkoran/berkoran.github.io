@@ -16,3 +16,13 @@ main:
     url: /files/Oran_CV.pdf
   - title: "Contact"
     url: /contact/
+
+tr:
+  - title: "Hakkımda"
+    url: /tr/hakkimda/
+  - title: "Yayınlar"
+    url: /tr/yayinlar/
+  - title: "Özgeçmiş"
+    url: /files/Oran_CV.pdf
+  - title: "İletişim"
+    url: /tr/iletisim/
