@@ -8,8 +8,9 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "About Me"
+    url: /
   - title: "Publications"
-    url: /publications/  
-    
+    url: /publications/
   - title: "CV"
-    url: /cv/
+    url: /files/Oran_CV.pdf
