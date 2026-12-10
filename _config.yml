@@ -25,9 +25,9 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "B. Berk Oran"
-  pronouns         : "he/him"  
+  pronouns         :  
   bio              : "Research Assistant at Bartın Univ. | PhD Student in ELT at Anadolu Univ. | Fulbright FLTA Alum @ Ole Miss"
-  location         : 
+  location         : "Bartın, Türkiye"
   employer         : 
   uri              : # URL
   email            : "boran@bartin.edu.tr" 
@@ -125,7 +125,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : "true"     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
