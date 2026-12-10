@@ -241,11 +241,12 @@ html[data-theme="dark"] .ri-num {
   }
 }
 
-/* Meme cat on top of "Back to top" */
-.footer-cat {
-  height: 44px;
-  width: auto;
+/* Meme cat under the page title on the home page */
+.title-cat {
   display: block;
+  height: 90px;
+  width: auto;
+  margin: 0.2rem 0 1.2rem;
 }
 
 /* Affiliations on the home page */
