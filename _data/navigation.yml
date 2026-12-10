@@ -9,7 +9,7 @@
 
 main:
   - title: "About Me"
-    url: /
+    url: /aboutme/
   - title: "Publications"
     url: /publications/
   - title: "CV"
