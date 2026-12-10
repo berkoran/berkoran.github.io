@@ -19,7 +19,13 @@
 </div>
 {% endif %}
 
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
-  Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a>
+<div class="page__footer-copyright" style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+  <span style="display: flex; align-items: center; gap: 0.75rem;">
+    <img src="{{ base_path }}/images/bo-mark.png" alt="" style="height: 32px; width: auto;">
+    <span style="line-height: 1.4;">
+      &copy; {{ site.time | date: '%Y' }} {{ site.author.name | default: site.name }}<br>
+      <span style="font-size: 0.85em; opacity: 0.7;">Last updated {{ "now" | date: "%d.%m.%Y" }}</span>
+    </span>
+  </span>
+  <a href="#" style="text-decoration: none;">↑ Back to top</a>
 </div>
