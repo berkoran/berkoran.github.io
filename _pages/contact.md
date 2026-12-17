@@ -66,7 +66,7 @@ translation: /tr/iletisim/
     <h2>Send a Message</h2>
     <form class="contact-form" id="contact-form">
       <input type="hidden" name="access_key" value="8c461ca6-ab9f-4d23-accd-fcb7efe24e05">
-      <input type="hidden" name="from_name" value="berkoran.github.io">
+      <input type="hidden" name="from_name" value="berkoran.com">
       <input type="checkbox" name="botcheck" class="contact-hp" tabindex="-1" autocomplete="off">
 
       <div class="contact-row">
