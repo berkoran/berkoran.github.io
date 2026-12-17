@@ -49,7 +49,7 @@ translation: /contact/
   <div class="contact-card">
     <h2>Ofis</h2>
     <p>Bartın Üniversitesi, Kutlubey Yerleşkesi</p>
-    <p>Edebiyat Fakültesi</p>
+    <p>İnsan ve Toplum Bilimleri Fakültesi</p>
     <p>3. Kat, 336 No'lu Oda</p>
     <p>Bartın</p>
     <div class="contact-block">
@@ -66,7 +66,7 @@ translation: /contact/
     <h2>Mesaj Gönderin</h2>
     <form class="contact-form" id="contact-form">
       <input type="hidden" name="access_key" value="8c461ca6-ab9f-4d23-accd-fcb7efe24e05">
-      <input type="hidden" name="from_name" value="berkoran.github.io">
+      <input type="hidden" name="from_name" value="berkoran.com">
       <input type="checkbox" name="botcheck" class="contact-hp" tabindex="-1" autocomplete="off">
 
       <div class="contact-row">
