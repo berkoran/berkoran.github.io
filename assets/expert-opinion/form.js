@@ -7,9 +7,23 @@
   var LAST = C.sections.length + 1;            /* step 0 = start, 1..n = sections, LAST = finish */
   var items = [];
   C.sections.forEach(function (s) { s.items.forEach(function (i) { items.push(i); }); });
-  var state, KEY;
+  var state, KEY, SENT, sentNow = {};
 
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* storage is off */ } }
+  /* Once an expert's answers have been sent, the form stays closed for that ID in this browser.
+     The mark is tied to the version, so new wording can be reviewed again. The "test" ID never locks. */
+  function isSent() {
+    if (state.id === "test") return false;
+    try { return !!(sentNow[state.id] || localStorage.getItem(SENT)); } catch (e) { return !!sentNow[state.id]; }
+  }
+  function markSent() {
+    if (state.id !== "test") {
+      sentNow[state.id] = true;
+      try { localStorage.setItem(SENT, new Date().toISOString()); } catch (e) { /* storage is off */ }
+    }
+    try { localStorage.removeItem(KEY); } catch (e) { /* storage is off */ }
+  }
+
+  function save() { if (isSent()) return; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* storage is off */ } }
   function answer(id) { return state.answers[id] || (state.answers[id] = { decision: "", comment: "" }); }
   function isDone(i) { var a = answer(i.id); return !!a.decision && (a.decision === "Keep" || !!a.comment.trim()); }
 
@@ -76,9 +90,7 @@
     about.append(el("p", {}, "Research questions:"));
     var ol = el("ol"); C.about.questions.forEach(function (t) { ol.append(el("li", {}, t)); });
     about.append(ol);
-    box.append(about,
-      field("Your field and position (optional)", "eo-role", state.role, function (v) { state.role = v; }),
-      field("Years of experience in the field (optional)", "eo-years", state.years, function (v) { state.years = v; }));
+    box.append(about);
     return box;
   }
 
@@ -115,47 +127,82 @@
     if (todo) box.append(el("p", {}, "Some items still need an answer or a short reason:"), todo);
     box.append(field("Do the frames and the interview together answer the research questions? Any other comments? (optional)", "eo-overall",
       state.overall, function (v) { state.overall = v; }, true));
-    var consent = el("input", { type: "checkbox", checked: state.consent });
-    consent.addEventListener("change", function () { state.consent = consent.checked; save(); });
     var status = el("p", { role: "status", className: "eo-status" });
     var send = el("button", { type: "button", className: "eo-main" }, "Send my opinion");
     var copy = el("button", { type: "button" }, "Download a copy");
-    copy.addEventListener("click", download);
+    copy.addEventListener("click", function () { download(payload()); });
     send.addEventListener("click", function () {
       if (missingList()) { status.textContent = "Please finish the items listed above first."; return; }
-      if (!state.consent) { status.textContent = "Please tick the box if you agree. Without it, your opinion can't be used."; consent.focus(); return; }
-      submit(send, status);
+      status.textContent = "";
+      confirmSend(status);
     });
-    box.append(el("label", { className: "eo-check" }, consent,
-      el("span", {}, "I agree that my comments may be used to revise these instruments and may be described in the paper without my name.")),
+    box.append(
+      el("p", { className: "eo-note" }, "Your answers will be used to improve these instruments. The paper will only say that experts reviewed them and what changed. It will not include your name or your comments."),
       el("p", { className: "eo-note" }, "Your answers are e-mailed to Berk Oran through Web3Forms, the same service as the contact page."),
       el("div", { className: "eo-actions" }, send, copy), status);
     return box;
   }
 
-  function submit(button, status) {
-    var p = payload();
-    button.disabled = true; status.textContent = "Sending…";
-    fetch("https://api.web3forms.com/submit", {
+  /* The last chance to go back. The box stays open while sending, so nothing can change meanwhile. */
+  function confirmSend(status) {
+    var yes = el("button", { type: "button", className: "eo-main" }, "Send now");
+    var no = el("button", { type: "button" }, "Go back");
+    var note = el("p", { role: "status" }), sending = false;
+    var box = el("dialog", { className: "eo-login" }, el("h2", { id: "eo-confirm-title" }, "Send your answers?"),
+      el("p", {}, "After you send them, you can't open or change your answers again."), note,
+      el("div", { className: "eo-actions" }, yes, no));
+    box.setAttribute("aria-labelledby", "eo-confirm-title");
+    /* Browsers let a second Escape close any box, so open it again while a send is under way */
+    box.addEventListener("cancel", function (e) { if (sending) e.preventDefault(); });
+    box.addEventListener("close", function () { if (sending) box.showModal(); else box.remove(); });
+    no.addEventListener("click", function () { box.close(); });
+    yes.addEventListener("click", function () {
+      if (isSent()) { box.close(); sentScreen(); return; }
+      sending = yes.disabled = no.disabled = true; note.textContent = "Sending…";
+      var p = payload();
+      send(p).then(function () { sending = false; markSent(); box.close(); sentScreen(p); }, function () {
+        sending = false;
+        box.close();
+        status.textContent = "Your answers could not be sent, but they are still saved here. Try again, or download a copy and e-mail it to " + C.contactEmail + ".";
+      });
+    });
+    document.body.append(box); box.showModal();
+  }
+
+  function send(p) {
+    return fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({ access_key: C.accessKey, from_name: "berkoran.com expert panel", subject: "Expert panel: answers from " + p.reviewer, message: emailText(p) })
     })
       .then(function (r) { return r.json(); })
-      .then(function (r) {
-        if (!r.success) throw new Error();
-        status.textContent = "Your answers were sent. Thank you! If you change something, you can send them again and the latest version will be used.";
-      })
-      .catch(function () {
-        status.textContent = "Your answers could not be sent, but they are still saved here. Try again, or download a copy and e-mail it to " + C.contactEmail + ".";
-      })
-      .then(function () { button.disabled = false; });
+      .then(function (r) { if (!r.success) throw new Error(); });
+  }
+
+  /* p is there only right after sending, so a copy can be saved once */
+  function sentScreen(p) {
+    var heading = el("h2", { tabIndex: -1 }, "Thank you"), actions = el("div", { className: "eo-actions" });
+    if (p) {
+      var copy = el("button", { type: "button" }, "Download a copy");
+      copy.addEventListener("click", function () { download(p); });
+      actions.append(copy);
+    }
+    if (state.id === "test") {
+      var again = el("button", { type: "button" }, "Start again (test ID only)");
+      again.addEventListener("click", function () { begin("test"); });
+      actions.append(again);
+    }
+    root.replaceChildren(heading,
+      el("p", {}, "Your answers have been sent to Berk Oran, and the form is now closed."),
+      el("p", {}, (p ? "If you want a copy for yourself, download it before you leave this page. " : "") +
+        "If you need to correct something, please write to " + C.contactEmail + "."), actions);
+    heading.focus({ preventScroll: true }); window.scrollTo(0, 0);
   }
 
   function payload() {
     return {
       version: C.version, submittedAt: new Date().toISOString(),
-      reviewer: state.id, role: state.role.trim(), years: state.years.trim(),
+      reviewer: state.id,
       answers: items.map(function (i) { var a = answer(i.id); return { id: i.id, text: i.text, tr: i.tr || "", decision: a.decision, comment: a.comment.trim() }; }),
       sections: C.sections.map(function (s) { return { id: s.id, title: s.title, comment: (state.sections[s.id] || "").trim() }; }),
       overall: state.overall.trim()
@@ -165,8 +212,7 @@
   /* One tab-separated line per item, so the e-mail can be pasted into a spreadsheet */
   function emailText(p) {
     var flat = function (v) { return v.replace(/\s+/g, " "); };
-    var lines = ["Expert: " + p.reviewer, "Field and position: " + (p.role || "-"), "Years of experience: " + (p.years || "-"),
-      "Instrument version: " + p.version, "Agreed to the use of comments: yes", ""];
+    var lines = ["Expert: " + p.reviewer, "Instrument version: " + p.version, ""];
     p.answers.forEach(function (a) { lines.push([a.id, a.decision, flat(a.comment) || "-", a.text].join("\t")); });
     lines.push("");
     p.sections.forEach(function (s) { lines.push([s.id, "Section comment", flat(s.comment) || "-", s.title].join("\t")); });
@@ -174,14 +220,14 @@
     return lines.join("\n");
   }
 
-  function download() {
-    var p = payload(), q = function (v) {
+  function download(p) {
+    var q = function (v) {
       v = String(v == null ? "" : v);
       if (/^[=+\-@\t\r]/.test(v)) v = "'" + v;
       return '"' + v.replace(/"/g, '""') + '"';
     };
-    var lead = [p.submittedAt, p.version, p.reviewer, p.role, p.years];
-    var rows = [["submitted_at", "version", "expert", "role", "years", "item", "text", "text_tr", "decision", "comment"]];
+    var lead = [p.submittedAt, p.version, p.reviewer];
+    var rows = [["submitted_at", "version", "expert", "item", "text", "text_tr", "decision", "comment"]];
     p.answers.forEach(function (a) { rows.push(lead.concat([a.id, a.text, a.tr, a.decision, a.comment])); });
     p.sections.forEach(function (s) { rows.push(lead.concat([s.id, s.title, "", "Section comment", s.comment])); });
     rows.push(lead.concat(["ALL", "Overall", "", "Overall comment", p.overall]));
@@ -193,6 +239,7 @@
   }
 
   function go(step, toMissing) {
+    if (isSent()) { sentScreen(); return; }
     state.step = step; save();
     var s = C.sections[step - 1];
     var title = step === 0 ? "Before you start" : step === LAST ? "Finish and send" : s.title;
@@ -213,7 +260,8 @@
 
   function begin(id) {
     KEY = "expert-opinion:" + C.version + ":" + id;
-    state = { id: id, step: 0, role: "", years: "", consent: false, checked: false, answers: {}, sections: {}, overall: "" };
+    SENT = "expert-opinion:sent:" + C.version + ":" + id;
+    state = { id: id, step: 0, checked: false, answers: {}, sections: {}, overall: "" };
     try {
       var saved = JSON.parse(localStorage.getItem(KEY));
       if (saved && saved.answers && saved.sections) state = Object.assign(state, saved, { id: id });
@@ -227,6 +275,16 @@
     root.replaceChildren(el("p", {}, "Please log in with the ID and password you were sent."), el("div", { className: "eo-actions" }, b));
     ExpertLogin.open("en", begin);
   }
+
+  /* Close the form too if it was sent from another tab, or if the browser brings back an old page */
+  function recheck() {
+    if (!state || !root.querySelector(".eo-step") || !isSent()) return;
+    var box = document.querySelector("dialog.eo-login[open]");
+    if (box) box.close();
+    sentScreen();
+  }
+  window.addEventListener("storage", recheck);
+  window.addEventListener("pageshow", recheck);
 
   root.textContent = "Loading…";
   ExpertLogin.fromLink().catch(function () { return null; }).then(function (id) {

@@ -14,7 +14,7 @@ window.EXPERT_FORM = {
   intro: [
     "Thank you for giving your opinion on these 37 draft items. For each one, choose Keep, Revise or Drop. If you choose Revise or Drop, please add a short reason.",
     "Each item is shown in English and Turkish. The Turkish is the version written for teachers, so please judge that wording too, and say so if the two versions do not mean the same thing.",
-    "Your answers are saved in this browser as you go, so you can stop and come back on the same device."
+    "Your answers are saved in this browser as you go, so you can stop and come back on the same device. Once you send them at the end, you can't open or change them again."
   ],
 
   about: {
