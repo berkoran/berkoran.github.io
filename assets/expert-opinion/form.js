@@ -91,7 +91,46 @@
     var ol = el("ol"); C.about.questions.forEach(function (t) { ol.append(el("li", {}, t)); });
     about.append(ol);
     box.append(about);
+    if (state.id === "test") box.append(loader());
     return box;
+  }
+
+  /* Test ID only: fills the form from a saved answer file, which can then be checked and sent as usual.
+     The file is JSON: { "version", "label", "answers": [{ "id", "decision", "comment" }], "sections": [{ "id", "comment" }], "overall" }
+     The label says whose answers these are. It is shown on every step and goes into the e-mail and its subject. */
+  function readAnswers(text) {
+    var d, isText = function (v, max) { return typeof v === "string" && v.length <= max; };
+    try { d = JSON.parse(text); } catch (e) { d = null; }
+    if (!d || typeof d !== "object" || !Array.isArray(d.answers)) throw new Error("This is not an answer file.");
+    if (d.version !== C.version) throw new Error("This file is for another version of the items (" + d.version + "). The form now shows " + C.version + ".");
+    if (!isText(d.label, 150) || !d.label.trim()) throw new Error("The file has no label saying whose answers these are.");
+    var byId = function (list) { var m = {}; (Array.isArray(list) ? list : []).forEach(function (x) { if (x && x.id) m[x.id] = x; }); return m; };
+    var given = byId(d.answers), parts = byId(d.sections);
+    var got = { answers: {}, sections: {}, overall: d.overall || "", source: d.label.replace(/\s+/g, " ").trim() };
+    items.forEach(function (i) {
+      var a = given[i.id] || {}, note = a.comment || "";
+      if (DECISIONS.indexOf(a.decision) < 0) throw new Error("Item " + i.id + " has no valid answer.");
+      if (!isText(note, 4000)) throw new Error("The comment on " + i.id + " is not valid.");
+      if (a.decision !== "Keep" && !note.trim()) throw new Error("Item " + i.id + " needs a short reason.");
+      got.answers[i.id] = { decision: a.decision, comment: note };
+    });
+    Object.keys(given).forEach(function (id) { if (!got.answers[id]) throw new Error("The form has no item " + id + "."); });
+    C.sections.forEach(function (s) { got.sections[s.id] = (parts[s.id] || {}).comment || ""; });
+    if (!isText(got.overall, 4000) || !C.sections.every(function (s) { return isText(got.sections[s.id], 4000); })) throw new Error("A general comment in the file is not valid.");
+    return got;
+  }
+
+  function loader() {
+    var status = el("p", { role: "status", className: "eo-status" });
+    var input = el("input", { id: "eo-file", type: "file", accept: ".json,application/json" });
+    input.addEventListener("change", function () {
+      var file = input.files[0];
+      if (!file) return;
+      file.text().then(function (t) { Object.assign(state, readAnswers(t)); go(LAST); })
+        .catch(function (e) { input.value = ""; status.textContent = e.message; });
+    });
+    return el("div", { className: "eo-field" }, el("label", { htmlFor: "eo-file" }, "Load an answer file (test ID only)"), input,
+      el("p", { className: "eo-note" }, "This replaces the answers in the form. Nothing is sent until you press Send."), status);
   }
 
   function sectionStep(s) {
@@ -100,6 +139,11 @@
       var dl = el("dl", { className: "eo-periods" });
       s.periods.forEach(function (p) { dl.append(el("dt", {}, p[0]), el("dd", {}, p[1])); });
       box.append(dl);
+    }
+    if (s.instructions) {
+      box.append(el("details", {}, el("summary", {}, "Instructions the teacher reads first"),
+        el("p", {}, s.instructions.text), el("p", { lang: "tr" }, s.instructions.tr),
+        el("p", { className: "eo-note" }, "If these need changes, please say so at the end of this part.")));
     }
     s.items.forEach(function (i, n) {
       if (i.group) box.append(el("h3", {}, i.group));
@@ -202,7 +246,7 @@
   function payload() {
     return {
       version: C.version, submittedAt: new Date().toISOString(),
-      reviewer: state.id,
+      reviewer: state.id + (state.source ? " (" + state.source + ")" : ""),
       answers: items.map(function (i) { var a = answer(i.id); return { id: i.id, text: i.text, tr: i.tr || "", decision: a.decision, comment: a.comment.trim() }; }),
       sections: C.sections.map(function (s) { return { id: s.id, title: s.title, comment: (state.sections[s.id] || "").trim() }; }),
       overall: state.overall.trim()
@@ -233,7 +277,7 @@
     rows.push(lead.concat(["ALL", "Overall", "", "Overall comment", p.overall]));
     var csv = "\ufeff" + rows.map(function (r) { return r.map(q).join(","); }).join("\r\n");
     var url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-    var link = el("a", { href: url, download: "expert-panel-" + p.reviewer + ".csv" });
+    var link = el("a", { href: url, download: "expert-panel-" + state.id + ".csv" });
     document.body.append(link); link.click(); link.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
   }
@@ -251,6 +295,7 @@
     if (step < LAST) { var next = el("button", { type: "button", className: "eo-main" }, step === 0 ? "Start" : "Next"); next.addEventListener("click", function () { go(step + 1); }); nav.append(next); }
     root.replaceChildren(
       el("p", { className: "eo-step" }, "Step " + (step + 1) + " of " + (LAST + 1)), bar, heading,
+      state.source ? el("p", { className: "eo-note" }, "Loaded from a file: " + state.source) : "",
       step === 0 ? startStep() : step === LAST ? finishStep() : sectionStep(s), nav);
     var target = toMissing && root.querySelector(".eo-missing");
     if (target) target.scrollIntoView({ block: "center" });
