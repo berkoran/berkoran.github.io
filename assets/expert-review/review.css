@@ -1,0 +1,33 @@
+.er{--er-line:#9aa0a6;--er-accent:#2B4BE0;max-width:46rem;line-height:1.55}
+html[data-theme=dark] .er{--er-accent:#8EA8FF}
+.er *{box-sizing:border-box}
+.er h2{margin:2.5rem 0 .5rem;font-size:1.35em}
+.er h3{margin:1.75rem 0 .25rem;font-size:1.05em}
+.er p{margin:0 0 .9rem}
+.er details{margin:1.25rem 0;border:1px solid var(--er-line);border-radius:8px;padding:.75rem 1rem}
+.er summary{cursor:pointer;font-weight:600}
+.er details[open] summary{margin-bottom:.75rem}
+.er fieldset{border:0;border-top:1px solid var(--er-line);margin:0;padding:1.1rem 0;min-width:0;background:none}
+.er legend{float:left;width:100%;padding:0;margin:0 0 .6rem;font-weight:400;font-size:1em}
+.er legend b{display:inline-block;min-width:2.6em}
+.er legend+*{clear:both}
+.er .er-tr{display:block;margin-top:.45rem;padding-left:.75rem;border-left:1px solid var(--er-line)}
+.er .er-note{font-size:.85em;margin:0 0 .6rem;opacity:.8}
+.er .er-choices{display:flex;flex-wrap:wrap;gap:.5rem}
+.er .er-choices label{display:flex;align-items:center;gap:.45rem;margin:0;padding:.45rem .9rem;min-height:44px;border:1px solid var(--er-line);border-radius:8px;cursor:pointer;font-size:1em;font-weight:400}
+.er .er-choices label:has(input:checked){border-color:var(--er-accent);box-shadow:inset 0 0 0 1px var(--er-accent);font-weight:600}
+.er input[type=radio],.er input[type=checkbox]{width:1.1em;height:1.1em;margin:0;flex:none;accent-color:var(--er-accent)}
+.er .er-field{display:block;margin:.8rem 0;font-size:1em;font-weight:400}
+.er .er-field span{display:block;margin-bottom:.25rem}
+.er textarea,.er input[type=text]{display:block;width:100%;margin:0;padding:.55rem .65rem;font:inherit;color:inherit;background:transparent;border:1px solid var(--er-line);border-radius:8px;box-shadow:none}
+.er textarea{min-height:3.25rem;resize:vertical}
+.er .er-check{display:flex;gap:.6rem;align-items:flex-start;margin:1.25rem 0;font-size:1em;font-weight:400}
+.er .er-check input{margin-top:.25em}
+.er :focus-visible{outline:2px solid var(--er-accent);outline-offset:2px}
+.er .er-error{color:#b3261e;margin:.5rem 0 0;font-size:.92em}
+html[data-theme=dark] .er .er-error{color:#ff9b93}
+.er .er-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.er button{font:inherit;font-weight:600;min-height:44px;padding:.5rem 1.2rem;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.er button.er-main{background:#2B4BE0;border-color:#2B4BE0;color:#fff}
+.er button:disabled{opacity:.55;cursor:default}
+.er .er-progress{font-size:.9em}

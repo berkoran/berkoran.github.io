@@ -12,6 +12,8 @@ main:
     url: /aboutme/
   - title: "Publications"
     url: /publications/
+  - title: "Ongoing Studies"
+    url: /ongoing-studies/
   - title: "CV"
     url: /files/Oran_CV.pdf
   - title: "Contact"
@@ -22,6 +24,8 @@ tr:
     url: /tr/hakkimda/
   - title: "Yayınlar"
     url: /tr/yayinlar/
+  - title: "Devam Eden Çalışmalar"
+    url: /tr/devam-eden-calismalar/
   - title: "Özgeçmiş"
     url: /files/Oran_CV.pdf
   - title: "İletişim"
