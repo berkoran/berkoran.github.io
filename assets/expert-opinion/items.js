@@ -26,7 +26,7 @@ window.EXPERT_FORM = {
       "The framework is Kelchtermans's (2009) work on how teachers understand themselves: their self-image, their self-esteem, what they see as their task, why they teach and how they see their future. It also covers their beliefs about teaching and their vulnerability to conditions they do not control."
     ],
     questions: [
-      "How do three EFL teachers narrate becoming English teachers during their novice years in disadvantaged schools, and what role do they see the school and its community playing in this?",
+      "How do three EFL teachers narrate the formation of their identities as English teachers during their novice years in disadvantaged schools?",
       "How do they understand themselves as English teachers now and in the future, and how do they connect this with their early experiences in these schools?"
     ]
   },
