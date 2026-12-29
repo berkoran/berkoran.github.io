@@ -35,11 +35,13 @@ TESOL
       <img class="logo-light" src="/images/logo-bartin.png" alt="Bartın University">
       <img class="logo-dark" src="/images/logo-bartin-dark.png" alt="Bartın University">
       <span class="aff-cap">Research Assistant</span>
+      <span class="aff-years">2023–present</span>
     </a>
     <a href="https://www.anadolu.edu.tr" title="Anadolu University: PhD Candidate, ELT" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-anadolu.png" alt="Anadolu University">
       <img class="logo-dark" src="/images/logo-anadolu-dark.png" alt="Anadolu University">
       <span class="aff-cap">PhD Candidate</span>
+      <span class="aff-years">2026–present</span>
     </a>
   </div>
 </div>
@@ -50,20 +52,24 @@ TESOL
     <a href="https://olemiss.edu" title="University of Mississippi: Fulbright FLTA Grantee" target="_blank" rel="noopener">
       <img src="/images/logo-olemiss.png" alt="University of Mississippi">
       <span class="aff-cap">Fulbright FLTA Grantee</span>
+      <span class="aff-years">2025–2026</span>
     </a>
     <a href="https://uludag.edu.tr" title="Bursa Uludağ University: BA and MA in ELT" target="_blank" rel="noopener">
       <img src="/images/logo-uludag.png" alt="Bursa Uludağ University">
       <span class="aff-cap">BA &amp; MA, ELT</span>
+      <span class="aff-years">2018–2025</span>
     </a>
     <a href="https://www.kp.dk" title="Københavns Professionshøjskole: Erasmus+ Mobility" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-kp.png" alt="Københavns Professionshøjskole">
       <img class="logo-dark" src="/images/logo-kp-dark.png" alt="Københavns Professionshøjskole">
       <span class="aff-cap">Erasmus+ Mobility</span>
+      <span class="aff-years">2019–2020</span>
     </a>
     <a href="https://www.halla.ac.kr" title="Halla University: Non-degree Program" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-halla.png" alt="Halla University">
       <img class="logo-dark" src="/images/logo-halla-dark.png" alt="Halla University">
       <span class="aff-cap">Non-degree Program</span>
+      <span class="aff-years">2024</span>
     </a>
   </div>
 </div>
