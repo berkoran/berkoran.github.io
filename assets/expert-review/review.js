@@ -79,7 +79,7 @@
       reviewer: state.code.trim(), role: state.role.trim(), years: state.years.trim(), consent: state.consent,
       answers: items.map(function (i) {
         var a = answer(i.id);
-        return { id: i.id, text: i.text, decision: a.decision, comment: a.comment.trim() };
+        return { id: i.id, text: i.text, tr: i.tr || "", decision: a.decision, comment: a.comment.trim() };
       }),
       sections: C.sections.map(function (s) { return { id: s.id, title: s.title, comment: (state.sections[s.id] || "").trim() }; }),
       overall: state.overall.trim()
@@ -111,10 +111,10 @@
       return '"' + v.replace(/"/g, '""') + '"';
     };
     var lead = [p.submittedAt, p.version, p.reviewer, p.role, p.years];
-    var rows = [["submitted_at", "version", "reviewer", "role", "years", "item", "text", "decision", "comment"]];
-    p.answers.forEach(function (a) { rows.push(lead.concat([a.id, a.text, a.decision, a.comment])); });
-    p.sections.forEach(function (s) { rows.push(lead.concat([s.id, s.title, "Section comment", s.comment])); });
-    rows.push(lead.concat(["ALL", "Overall", "Overall comment", p.overall]));
+    var rows = [["submitted_at", "version", "reviewer", "role", "years", "item", "text", "text_tr", "decision", "comment"]];
+    p.answers.forEach(function (a) { rows.push(lead.concat([a.id, a.text, a.tr, a.decision, a.comment])); });
+    p.sections.forEach(function (s) { rows.push(lead.concat([s.id, s.title, "", "Section comment", s.comment])); });
+    rows.push(lead.concat(["ALL", "Overall", "", "Overall comment", p.overall]));
     var csv = "\ufeff" + rows.map(function (r) { return r.map(q).join(","); }).join("\r\n");
     var url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
     var link = el("a", { href: url, download: "expert-review-" + (p.reviewer.replace(/[^\w-]/g, "") || "reviewer") + ".csv" });

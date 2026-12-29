@@ -11,7 +11,7 @@ html[data-theme=dark] .er{--er-accent:#8EA8FF}
 .er legend{float:left;width:100%;padding:0;margin:0 0 .6rem;font-weight:400;font-size:1em}
 .er legend b{display:inline-block;min-width:2.6em}
 .er legend+*{clear:both}
-.er .er-tr{display:block;font-style:italic;margin-top:.3rem}
+.er .er-tr{display:block;margin-top:.45rem;padding-left:.75rem;border-left:1px solid var(--er-line)}
 .er .er-note{font-size:.85em;margin:0 0 .6rem;opacity:.8}
 .er .er-choices{display:flex;flex-wrap:wrap;gap:.5rem}
 .er .er-choices label{display:flex;align-items:center;gap:.45rem;margin:0;padding:.45rem .9rem;min-height:44px;border:1px solid var(--er-line);border-radius:8px;cursor:pointer;font-size:1em;font-weight:400}
