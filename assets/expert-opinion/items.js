@@ -2,8 +2,9 @@
    Each item: id (keep it unique and stable), text, and optionally
      tr    the Turkish wording, shown under the English
      note  what the item is meant to reach
+   Each section is one step of the form. "periods" lists the time each teacher writes about.
    Change "version" whenever the wording changes, so that each answer is tied to what was reviewed. */
-window.EXPERT_REVIEW = {
+window.EXPERT_FORM = {
   version: "v18, Turkish draft 2",
 
   /* Reviews are e-mailed through Web3Forms with the same key as the contact page. */
@@ -11,9 +12,10 @@ window.EXPERT_REVIEW = {
   contactEmail: "boran@bartin.edu.tr",
 
   intro: [
-    "Thank you for reviewing these instruments. For each item, please say whether to keep it, revise it or drop it, and give a short reason when you choose revise or drop. Your answers are saved in this browser as you go, so you can stop and come back on the same device.",
-    "Each item is shown in English and then in Turkish. The teachers will read only the Turkish, so please judge that wording too, and tell us if the two versions do not mean the same thing.",
-    "This is a learning exercise. The study is hypothetical, its participants and data are not real, and it is being written to practise qualitative research. Your review is real, and it will be reported separately from the hypothetical data."
+    "Thank you for giving your opinion on these 37 items. For each one, choose Keep, Revise or Drop. If you choose Revise or Drop, please add a short reason.",
+    "Each item is shown in English and Turkish. The teachers will read only the Turkish, so please judge that wording too, and say so if the two versions do not mean the same thing.",
+    "This is a learning exercise. The study is hypothetical, its participants and data are not real, and it is being written to practise qualitative research. Your opinion is real, and it will be reported separately from the hypothetical data.",
+    "Your answers are saved in this browser as you go, so you can stop and come back on the same device."
   ],
 
   about: {
@@ -34,7 +36,8 @@ window.EXPERT_REVIEW = {
     {
       id: "F1",
       title: "Frame 1: The beginning",
-      description: "25th-year teacher: her first years in her first school. 7th-year teacher: her first year. 2nd-year teacher: her first weeks at this school. Teachers see the starters as one connected paragraph, in this order.",
+      description: "Teachers complete these sentences about one photograph. They see them as one connected paragraph, in this order.",
+      periods: [["2nd-year teacher", "her first weeks at this school"], ["7th-year teacher", "her first year"], ["25th-year teacher", "her first years in her first school"]],
       items: [
         { id: "F1.1", text: "This photograph was taken in … It shows … I chose it because …",
           tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -57,7 +60,8 @@ window.EXPERT_REVIEW = {
     {
       id: "F2",
       title: "Frame 2: The middle",
-      description: "25th-year teacher: a period in the middle of her career that she sees as a turning point. 7th-year teacher: around her third to fifth year. 2nd-year teacher: the end of her first year.",
+      description: "The same format, with a second photograph from a later period.",
+      periods: [["2nd-year teacher", "the end of her first year"], ["7th-year teacher", "around her third to fifth year"], ["25th-year teacher", "a period in the middle of her career that she sees as a turning point"]],
       items: [
         { id: "F2.1", text: "This photograph was taken in … It shows … I chose it because …",
           tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -78,7 +82,7 @@ window.EXPERT_REVIEW = {
     {
       id: "F3",
       title: "Frame 3: The present",
-      description: "All three teachers write about their work now.",
+      description: "The same format, with a third photograph. All three teachers write about their work now.",
       items: [
         { id: "F3.1", text: "This photograph shows my work now. It shows … I chose it because …",
           tr: "Bu fotoğraf şu anki işimi gösteriyor. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -95,9 +99,9 @@ window.EXPERT_REVIEW = {
       ]
     },
     {
-      id: "I",
-      title: "Interview questions",
-      description: "One semi-structured online interview per teacher, held after the third frame is returned.",
+      id: "IA",
+      title: "Interview: opening and photographs",
+      description: "Each teacher has one online interview after returning the third frame. These questions come first.",
       items: [
         { group: "Opening", id: "I1", text: "How did you come to be an English teacher? Tell me briefly about your teacher education and practicum.",
           tr: "İngilizce öğretmeni olmaya nasıl karar verdiniz, bu mesleğe nasıl geldiniz? Öğretmenlik eğitiminizden ve stajınızdan kısaca söz eder misiniz?" },
@@ -110,7 +114,14 @@ window.EXPERT_REVIEW = {
         { id: "I5", text: "In your frame you wrote “[quote from the frame]”. Can you tell me more about that? [Two to four follow-ups prepared from each frame.]",
           tr: "Çerçevede “[çerçeveden alıntı]” yazmışsınız. Bunu biraz daha anlatır mısınız? [Her çerçeve için iki ila dört devam sorusu hazırlanır.]" },
         { id: "I6", text: "When you look at this photograph now, how do you see that period?",
-          tr: "Şimdi bu fotoğrafa baktığınızda o dönemi nasıl görüyorsunuz?" },
+          tr: "Şimdi bu fotoğrafa baktığınızda o dönemi nasıl görüyorsunuz?" }
+      ]
+    },
+    {
+      id: "IB",
+      title: "Interview: school, problems and closing",
+      description: "The same interview continues with these questions.",
+      items: [
         { group: "The school and community", id: "I7", text: "Who helped you learn to teach there, and who made it harder? Think of your mentor, colleagues, administrators, parents and students.",
           tr: "Orada öğretmenliği öğrenmenize kimler yardımcı oldu, kimler bunu zorlaştırdı? Danışman öğretmeninizi, meslektaşlarınızı, yöneticileri, velileri ve öğrencileri düşünün.", note: "Ecological dimension; research question 2" },
         { id: "I8", text: "When you started, how did the way things were done at the school compare with how you wanted to teach? What did you do?",
