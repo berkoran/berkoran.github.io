@@ -37,10 +37,10 @@ TESOL
       <span class="aff-cap">Research Assistant</span>
       <span class="aff-years">2023–present</span>
     </a>
-    <a href="https://www.anadolu.edu.tr" title="Anadolu University: PhD Candidate, ELT" target="_blank" rel="noopener">
+    <a href="https://www.anadolu.edu.tr" title="Anadolu University: PhD Student, ELT" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-anadolu.png" alt="Anadolu University">
       <img class="logo-dark" src="/images/logo-anadolu-dark.png" alt="Anadolu University">
-      <span class="aff-cap">PhD Candidate</span>
+      <span class="aff-cap">PhD Student</span>
       <span class="aff-years">2026–present</span>
     </a>
   </div>
