@@ -12,17 +12,16 @@ window.EXPERT_FORM = {
   contactEmail: "boran@bartin.edu.tr",
 
   intro: [
-    "Thank you for giving your opinion on these 37 items. For each one, choose Keep, Revise or Drop. If you choose Revise or Drop, please add a short reason.",
-    "Each item is shown in English and Turkish. The teachers will read only the Turkish, so please judge that wording too, and say so if the two versions do not mean the same thing.",
-    "This is a learning exercise. The study is hypothetical, its participants and data are not real, and it is being written to practise qualitative research. Your opinion is real, and it will be reported separately from the hypothetical data.",
+    "Thank you for giving your opinion on these 37 draft items. For each one, choose Keep, Revise or Drop. If you choose Revise or Drop, please add a short reason.",
+    "Each item is shown in English and Turkish. The Turkish is the version written for teachers, so please judge that wording too, and say so if the two versions do not mean the same thing.",
     "Your answers are saved in this browser as you go, so you can stop and come back on the same device."
   ],
 
   about: {
     title: "About the study",
     paragraphs: [
-      "The study asks how three teachers of English as a foreign language, in their 2nd, 7th and 25th years, narrate their professional development. All three began teaching in schools serving disadvantaged communities in Türkiye.",
-      "Each teacher fills in a short background form, then completes three photo-narrative frames, one at a time by e-mail. In each frame they choose a photograph and complete sentence starters about it. One online interview follows. Everything is conducted in Turkish.",
+      "The instruments are designed for three teachers of English as a foreign language, in their 2nd, 7th and 25th years, who began teaching in schools serving disadvantaged communities in Türkiye. The focus is on how teachers narrate their professional development.",
+      "The design has three parts for each teacher: a short background form, three photo-narrative frames sent one at a time by e-mail, and one online interview. In each frame, the teacher chooses a photograph and completes sentence starters about it. All parts are designed to be used in Turkish.",
       "The framework is Vonk's (1995) three dimensions of novice teacher development: personal, knowledge and skills, and ecological (the school environment). Tsui's (2003, 2009) work on expertise informs the third question."
     ],
     questions: [
@@ -36,7 +35,7 @@ window.EXPERT_FORM = {
     {
       id: "F1",
       title: "Frame 1: The beginning",
-      description: "Teachers complete these sentences about one photograph. They see them as one connected paragraph, in this order.",
+      description: "In this frame, a teacher completes these sentences about one photograph. They appear as one connected paragraph, in this order.",
       periods: [["2nd-year teacher", "her first weeks at this school"], ["7th-year teacher", "her first year"], ["25th-year teacher", "her first years in her first school"]],
       items: [
         { id: "F1.1", text: "This photograph was taken in … It shows … I chose it because …",
@@ -82,7 +81,7 @@ window.EXPERT_FORM = {
     {
       id: "F3",
       title: "Frame 3: The present",
-      description: "The same format, with a third photograph. All three teachers write about their work now.",
+      description: "The same format, with a third photograph, about the teacher's work now.",
       items: [
         { id: "F3.1", text: "This photograph shows my work now. It shows … I chose it because …",
           tr: "Bu fotoğraf şu anki işimi gösteriyor. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -101,7 +100,7 @@ window.EXPERT_FORM = {
     {
       id: "IA",
       title: "Interview: opening and photographs",
-      description: "Each teacher has one online interview after returning the third frame. These questions come first.",
+      description: "The design has one online interview per teacher, held after the third frame. These questions come first.",
       items: [
         { group: "Opening", id: "I1", text: "How did you come to be an English teacher? Tell me briefly about your teacher education and practicum.",
           tr: "İngilizce öğretmeni olmaya nasıl karar verdiniz, bu mesleğe nasıl geldiniz? Öğretmenlik eğitiminizden ve stajınızdan kısaca söz eder misiniz?" },
@@ -120,7 +119,7 @@ window.EXPERT_FORM = {
     {
       id: "IB",
       title: "Interview: school, problems and closing",
-      description: "The same interview continues with these questions.",
+      description: "The same interview would continue with these questions.",
       items: [
         { group: "The school and community", id: "I7", text: "Who helped you learn to teach there, and who made it harder? Think of your mentor, colleagues, administrators, parents and students.",
           tr: "Orada öğretmenliği öğrenmenize kimler yardımcı oldu, kimler bunu zorlaştırdı? Danışman öğretmeninizi, meslektaşlarınızı, yöneticileri, velileri ve öğrencileri düşünün.", note: "Ecological dimension; research question 2" },

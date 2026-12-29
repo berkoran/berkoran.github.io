@@ -1,26 +1,27 @@
 ---
 layout: archive
-title: "Uzman Görüşü"
-permalink: /tr/uzman-gorusu/
+title: "Uzman Paneli"
+permalink: /tr/uzman-paneli/
 redirect_from:
+  - /tr/uzman-gorusu/
   - /tr/devam-eden-calismalar/
 author_profile: true
 lang: tr
-translation: /expert-opinion/
+translation: /expert-panel/
 ---
 
 {% include base_path %}
 
 <h2>Türkiye'de dezavantajlı okullarda mesleğin ilk yıllarındaki İngilizce öğretmenleri</h2>
-<p><strong>Durum:</strong> veri toplama araçları için uzman görüşü alınıyor</p>
-<p>Kariyerlerinin farklı aşamalarındaki üç İngilizce öğretmeninin mesleğe ilk yıllarını nasıl anlattığını inceleyen bir anlatı araştırması. Çalışmada fotoğraflı anlatı çerçeveleri ve her öğretmenle bir görüşme kullanılıyor. Çalışma, bir doktora dersi kapsamında nitel araştırmayı öğrenmek için hazırlanan varsayımsal bir alıştırmadır; katılımcılar ve veriler gerçek değildir.</p>
+<p><strong>Durum:</strong> taslak veri toplama araçları için uzman görüşü alınıyor</p>
+<p>Kariyerlerinin farklı aşamalarındaki İngilizce öğretmenlerinin meslekteki ilk yıllarını nasıl anlattığını inceleyen bir anlatı araştırması için hazırlanan fotoğraflı anlatı çerçeveleri ve görüşme soruları taslağı. Davet edilen uzmanlar her maddeyi burada değerlendirir.</p>
 <p><button type="button" class="eo-open" id="eo-open">Uzman girişi</button></p>
 
 <link rel="stylesheet" href="{{ base_path }}/assets/expert-opinion/style.css">
 <script src="{{ base_path }}/assets/expert-opinion/login.js"></script>
 <script>
   (function () {
-    var form = "{{ base_path }}/expert-opinion/form/";
+    var form = "{{ base_path }}/expert-panel/form/";
     function enter() { ExpertLogin.open("{{ page.lang }}", function () { location.href = form; }); }
     document.getElementById("eo-open").addEventListener("click", enter);
     enter();

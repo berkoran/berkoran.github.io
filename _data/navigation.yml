@@ -12,8 +12,6 @@ main:
     url: /aboutme/
   - title: "Publications"
     url: /publications/
-  - title: "Expert Opinion"
-    url: /expert-opinion/
   - title: "CV"
     url: /files/Oran_CV.pdf
   - title: "Contact"
@@ -24,9 +22,16 @@ tr:
     url: /tr/hakkimda/
   - title: "Yayınlar"
     url: /tr/yayinlar/
-  - title: "Uzman Görüşü"
-    url: /tr/uzman-gorusu/
   - title: "Özgeçmiş"
     url: /files/Oran_CV.pdf
   - title: "İletişim"
     url: /tr/iletisim/
+
+# The link beside the language flags. Change a title here to rename it.
+beside_flags:
+  en:
+    title: "Expert Panel"
+    url: /expert-panel/
+  tr:
+    title: "Uzman Paneli"
+    url: /tr/uzman-paneli/

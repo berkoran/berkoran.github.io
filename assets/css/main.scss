@@ -330,6 +330,45 @@ html[data-theme="dark"] .logo-dark {
   flex-shrink: 0;
   margin-left: 1rem;
 }
+.masthead__side-link {
+  padding: 0.35rem 0;
+  color: var(--global-masthead-link-color);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+.masthead__side-link:hover {
+  color: var(--global-masthead-link-color-hover);
+}
+.masthead__side-link.selected {
+  font-weight: 600;
+  border-bottom-color: currentColor;
+}
+@media (max-width: 480px) {
+  .masthead__tools {
+    gap: 0.7rem;
+    margin-left: 0.5rem;
+  }
+  .masthead__side-link {
+    font-size: 0.8em;
+    line-height: 1.2;
+    text-align: center;
+    width: min-content;
+    white-space: normal;
+  }
+  .greedy-nav {
+    min-width: 0;
+  }
+  .masthead__menu .masthead__menu-item--lg {
+    padding-right: 0;
+  }
+  .masthead__menu .visible-links .masthead__menu-item--lg a {
+    margin-right: 0.35rem;
+  }
+  .masthead__menu .visible-links #theme-toggle > button {
+    margin-left: 0.35rem;
+  }
+}
 .lang-toggle a {
   display: flex;
   align-items: center;

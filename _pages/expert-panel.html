@@ -1,26 +1,27 @@
 ---
 layout: archive
-title: "Expert Opinion"
-permalink: /expert-opinion/
+title: "Expert Panel"
+permalink: /expert-panel/
 redirect_from:
+  - /expert-opinion/
   - /ongoing-studies/
 author_profile: true
 lang: en
-translation: /tr/uzman-gorusu/
+translation: /tr/uzman-paneli/
 ---
 
 {% include base_path %}
 
 <h2>Early-career EFL teachers in disadvantaged schools in Türkiye</h2>
-<p><strong>Status:</strong> expert review of the data collection instruments</p>
-<p>A narrative inquiry into how three English teachers at different career stages describe their first years of teaching. It uses photo-narrative frames and one interview per teacher. </p>
+<p><strong>Status:</strong> expert review of the draft instruments</p>
+<p>Draft photo-narrative frames and interview questions for a narrative inquiry into how English teachers at different career stages describe their first years of teaching. Invited experts review each item here.</p>
 <p><button type="button" class="eo-open" id="eo-open">Expert login</button></p>
 
 <link rel="stylesheet" href="{{ base_path }}/assets/expert-opinion/style.css">
 <script src="{{ base_path }}/assets/expert-opinion/login.js"></script>
 <script>
   (function () {
-    var form = "{{ base_path }}/expert-opinion/form/";
+    var form = "{{ base_path }}/expert-panel/form/";
     function enter() { ExpertLogin.open("{{ page.lang }}", function () { location.href = form; }); }
     document.getElementById("eo-open").addEventListener("click", enter);
     enter();

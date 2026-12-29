@@ -139,7 +139,7 @@
     fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({ access_key: C.accessKey, from_name: "berkoran.com expert opinion", subject: "Expert opinion from " + p.reviewer, message: emailText(p) })
+      body: JSON.stringify({ access_key: C.accessKey, from_name: "berkoran.com expert panel", subject: "Expert panel: answers from " + p.reviewer, message: emailText(p) })
     })
       .then(function (r) { return r.json(); })
       .then(function (r) {
@@ -187,7 +187,7 @@
     rows.push(lead.concat(["ALL", "Overall", "", "Overall comment", p.overall]));
     var csv = "\ufeff" + rows.map(function (r) { return r.map(q).join(","); }).join("\r\n");
     var url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-    var link = el("a", { href: url, download: "expert-opinion-" + p.reviewer + ".csv" });
+    var link = el("a", { href: url, download: "expert-panel-" + p.reviewer + ".csv" });
     document.body.append(link); link.click(); link.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
   }
