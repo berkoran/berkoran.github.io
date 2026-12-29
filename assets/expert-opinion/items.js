@@ -21,13 +21,13 @@ window.EXPERT_FORM = {
   about: {
     title: "About the study",
     paragraphs: [
-      "The instruments are designed for three teachers of English as a foreign language, in their 2nd, 7th and 25th years, who began teaching in schools serving disadvantaged communities in Türkiye. The focus is on who they were becoming as English teachers there, and on how they see themselves now.",
+      "The instruments are designed for three teachers of English as a foreign language, in their 2nd, 7th and 25th years, who began teaching in schools serving disadvantaged communities in Türkiye. The focus is on how their professional identities as English teachers form there, and on how they see themselves now and in the future.",
       "The design has three parts for each teacher: a short background form, three photo-narrative frames sent one at a time by e-mail, and one online interview. In each frame, the teacher chooses a photograph and completes sentence starters about it. All parts are designed to be used in Turkish.",
       "The framework is Kelchtermans's (2009) work on how teachers understand themselves: their self-image, their self-esteem, what they see as their task, why they teach and how they see their future. It also covers their beliefs about teaching and their vulnerability to conditions they do not control."
     ],
     questions: [
-      "How do three EFL teachers narrate who they were becoming as English teachers in their novice years in schools serving disadvantaged communities, and what part do they give to the school and its community?",
-      "How do they see themselves as English teachers now, and how do they connect this with their novice years?"
+      "How do three EFL teachers narrate becoming English teachers during their novice years in disadvantaged schools, and what role do they see the school and its community playing in this?",
+      "How do they understand themselves as English teachers now and in the future, and how do they connect this with their early experiences in these schools?"
     ]
   },
 
