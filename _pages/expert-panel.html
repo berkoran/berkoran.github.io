@@ -1,12 +1,13 @@
 ---
 layout: archive
-title: "Expert Opinion"
-permalink: /expert-opinion/
+title: "Expert Panel"
+permalink: /expert-panel/
 redirect_from:
+  - /expert-opinion/
   - /ongoing-studies/
 author_profile: true
 lang: en
-translation: /tr/uzman-gorusu/
+translation: /tr/uzman-paneli/
 ---
 
 {% include base_path %}
@@ -20,7 +21,7 @@ translation: /tr/uzman-gorusu/
 <script src="{{ base_path }}/assets/expert-opinion/login.js"></script>
 <script>
   (function () {
-    var form = "{{ base_path }}/expert-opinion/form/";
+    var form = "{{ base_path }}/expert-panel/form/";
     function enter() { ExpertLogin.open("{{ page.lang }}", function () { location.href = form; }); }
     document.getElementById("eo-open").addEventListener("click", enter);
     enter();

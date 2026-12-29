@@ -1,12 +1,13 @@
 ---
 layout: archive
-title: "Uzman Görüşü"
-permalink: /tr/uzman-gorusu/
+title: "Uzman Paneli"
+permalink: /tr/uzman-paneli/
 redirect_from:
+  - /tr/uzman-gorusu/
   - /tr/devam-eden-calismalar/
 author_profile: true
 lang: tr
-translation: /expert-opinion/
+translation: /expert-panel/
 ---
 
 {% include base_path %}
@@ -20,7 +21,7 @@ translation: /expert-opinion/
 <script src="{{ base_path }}/assets/expert-opinion/login.js"></script>
 <script>
   (function () {
-    var form = "{{ base_path }}/expert-opinion/form/";
+    var form = "{{ base_path }}/expert-panel/form/";
     function enter() { ExpertLogin.open("{{ page.lang }}", function () { location.href = form; }); }
     document.getElementById("eo-open").addEventListener("click", enter);
     enter();

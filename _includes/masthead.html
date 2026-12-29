@@ -1,9 +1,11 @@
 {% include base_path %}
 {% if page.lang == 'tr' %}
   {% assign nav_links = site.data.navigation.tr %}
+  {% assign side_link = site.data.navigation.beside_flags.tr %}
   {% assign home_url = '/tr/' %}
 {% else %}
   {% assign nav_links = site.data.navigation.main %}
+  {% assign side_link = site.data.navigation.beside_flags.en %}
   {% assign home_url = '/' %}
 {% endif %}
 <div class="masthead">
@@ -33,6 +35,9 @@
       </nav>
     </div>
     <div class="masthead__tools">
+      {% if side_link %}
+      <a class="masthead__side-link{% if page.url contains side_link.url %} selected{% endif %}" href="{{ base_path }}{{ side_link.url }}">{{ side_link.title }}</a>
+      {% endif %}
       {% if page.translation %}
       <div class="lang-toggle">
         {% if page.lang == 'tr' %}
