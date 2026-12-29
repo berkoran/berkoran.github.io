@@ -4,7 +4,7 @@
      note  what the item is meant to reach
    Change "version" whenever the wording changes, so that each answer is tied to what was reviewed. */
 window.EXPERT_REVIEW = {
-  version: "v17, Turkish draft 1",
+  version: "v18, Turkish draft 2",
 
   /* Reviews are e-mailed through Web3Forms with the same key as the contact page. */
   accessKey: "8c461ca6-ab9f-4d23-accd-fcb7efe24e05",
@@ -19,7 +19,7 @@ window.EXPERT_REVIEW = {
   about: {
     title: "About the study",
     paragraphs: [
-      "The study asks how three teachers of English as a foreign language, in their 1st, 7th and 25th years, narrate their professional development. All three began teaching in schools serving disadvantaged communities in Türkiye.",
+      "The study asks how three teachers of English as a foreign language, in their 2nd, 7th and 25th years, narrate their professional development. All three began teaching in schools serving disadvantaged communities in Türkiye.",
       "Each teacher fills in a short background form, then completes three photo-narrative frames, one at a time by e-mail. In each frame they choose a photograph and complete sentence starters about it. One online interview follows. Everything is conducted in Turkish.",
       "The framework is Vonk's (1995) three dimensions of novice teacher development: personal, knowledge and skills, and ecological (the school environment). Tsui's (2003, 2009) work on expertise informs the third question."
     ],
@@ -34,7 +34,7 @@ window.EXPERT_REVIEW = {
     {
       id: "F1",
       title: "Frame 1: The beginning",
-      description: "25th-year teacher: her first years in her first school. 7th-year teacher: her first year. 1st-year teacher: her first weeks at this school. Teachers see the starters as one connected paragraph, in this order.",
+      description: "25th-year teacher: her first years in her first school. 7th-year teacher: her first year. 2nd-year teacher: her first weeks at this school. Teachers see the starters as one connected paragraph, in this order.",
       items: [
         { id: "F1.1", text: "This photograph was taken in … It shows … I chose it because …",
           tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -57,7 +57,7 @@ window.EXPERT_REVIEW = {
     {
       id: "F2",
       title: "Frame 2: The middle",
-      description: "25th-year teacher: a period in the middle of her career that she sees as a turning point. 7th-year teacher: around her third to fifth year. 1st-year teacher: the end of her first term.",
+      description: "25th-year teacher: a period in the middle of her career that she sees as a turning point. 7th-year teacher: around her third to fifth year. 2nd-year teacher: the end of her first year.",
       items: [
         { id: "F2.1", text: "This photograph was taken in … It shows … I chose it because …",
           tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
@@ -90,8 +90,8 @@ window.EXPERT_REVIEW = {
           tr: "Okulumda bir sınırlılık olarak gördüğüm bir şey şu: … Bu konuda yaptığım şey ise şu: …" },
         { id: "F3.5", text: "When I compare the three photographs, what I realise is …",
           tr: "Üç fotoğrafı karşılaştırdığımda fark ettiğim şey şu: …" },
-        { id: "F3.6", text: "1st-year teacher: I think this school is making me a teacher who … / 7th-year and 25th-year teachers: My first years in a school like that made me a teacher who …",
-          tr: "1. yılındaki öğretmen: Bence bu okul beni … bir öğretmen yapıyor. / 7. ve 25. yılındaki öğretmenler: Böyle bir okulda geçirdiğim ilk yıllar beni … bir öğretmen yaptı." }
+        { id: "F3.6", text: "2nd-year teacher: I think this school is making me a teacher who … / 7th-year and 25th-year teachers: My first years in a school like that made me a teacher who …",
+          tr: "2. yılındaki öğretmen: Bence bu okul beni … bir öğretmen yapıyor. / 7. ve 25. yılındaki öğretmenler: Böyle bir okulda geçirdiğim ilk yıllar beni … bir öğretmen yaptı." }
       ]
     },
     {
@@ -125,8 +125,8 @@ window.EXPERT_REVIEW = {
           tr: "Okulunuzda, içinde çalışmanın veya aşmanın bir yolunu bulduğunuz bir kısıtlama var mı? Zamanla kabullendiğiniz bir kısıtlama var mı?", note: "“Situated possibilities” (Tsui)" },
         { id: "I13", text: "When something does not work in a lesson, what do you usually think is the reason?",
           tr: "Derste bir şey yolunda gitmediğinde, bunun nedeninin genellikle ne olduğunu düşünürsünüz?", note: "Attribution of difficulty" },
-        { group: "Closing", id: "I14", text: "7th-year and 25th-year teachers: Looking back now, what did your first years in that school make of you as a teacher? / 1st-year teacher: What do you think your first year in this school will make of you as a teacher?",
-          tr: "7. ve 25. yılındaki öğretmenler: Bugünden geriye baktığınızda, o okuldaki ilk yıllarınız sizi nasıl bir öğretmen yaptı? / 1. yılındaki öğretmen: Bu okuldaki ilk yılınızın sizi nasıl bir öğretmen yapacağını düşünüyorsunuz?" },
+        { group: "Closing", id: "I14", text: "7th-year and 25th-year teachers: Looking back now, what did your first years in that school make of you as a teacher? / 2nd-year teacher: What do you think your first years in this school are making of you as a teacher?",
+          tr: "7. ve 25. yılındaki öğretmenler: Bugünden geriye baktığınızda, o okuldaki ilk yıllarınız sizi nasıl bir öğretmen yaptı? / 2. yılındaki öğretmen: Bu okuldaki ilk yıllarınızın sizi nasıl bir öğretmen yaptığını düşünüyorsunuz?" },
         { id: "I15", text: "How did choosing the photographs and completing the frames affect what you remembered or how you see your work? Was there a photograph you wanted to use but did not have, or chose not to send?",
           tr: "Fotoğrafları seçmek ve çerçeveleri tamamlamak, hatırladıklarınızı veya işinize bakışınızı nasıl etkiledi? Kullanmak isteyip de elinizde olmayan veya göndermemeyi tercih ettiğiniz bir fotoğraf var mıydı?" },
         { id: "I16", text: "Is there anything I did not ask that you would like to add?",
