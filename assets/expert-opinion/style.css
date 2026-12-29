@@ -1,0 +1,63 @@
+.eo,.eo-login,.eo-open{--eo-line:#c3c8cf;--eo-edge:#80868d;--eo-accent:#2B4BE0;--eo-soft:rgba(127,127,127,.08);--eo-red:#b3261e}
+html[data-theme=dark] :is(.eo,.eo-login,.eo-open){--eo-line:#3a3d42;--eo-edge:#8b9097;--eo-accent:#8EA8FF;--eo-red:#ff9b93}
+.eo{max-width:44rem;font-size:1.05rem;line-height:1.6}
+.eo *,.eo-login *{box-sizing:border-box}
+.eo p{margin:0 0 1rem;font-size:1em}
+#expert-form h2{margin:.9rem 0 1rem;padding:0;border:0;font-size:1.45em!important;line-height:1.25}
+.eo h2:focus{outline:none}
+#expert-form h3{margin:2.25rem 0 .75rem;font-size:1.15em!important}
+.eo .eo-step{margin:0 0 .35rem;font-size:.9em}
+.eo progress{display:block;width:100%;height:6px;accent-color:var(--eo-accent)}
+.eo details{margin:1.25rem 0;border:1px solid var(--eo-line);border-radius:8px;padding:.85rem 1.1rem}
+.eo summary{cursor:pointer;font-weight:600}
+.eo details[open] summary{margin-bottom:.75rem}
+.eo .eo-periods{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.25rem;margin:0 0 1.5rem;font-size:.95em}
+.eo .eo-periods dt{margin:0;font-weight:600}
+.eo .eo-periods dd{margin:0}
+.eo .eo-card{margin:0 0 1.25rem;padding:1.25rem 1.35rem;border:1px solid var(--eo-line);border-radius:10px;background:none;min-width:0}
+.eo .eo-card.eo-missing{border-color:var(--eo-red)}
+.eo legend{float:left;width:100%;margin:0 0 1rem;padding:0;border:0;font-size:1em;font-weight:400}
+.eo legend+*{clear:both}
+.eo legend span{display:block}
+.eo .eo-count{font-size:.82em;margin-bottom:.4rem}
+.eo .eo-en{font-size:1.12em;font-weight:600;line-height:1.45}
+.eo .eo-tr{font-size:1.08em;line-height:1.5;margin-top:.5rem}
+.eo .eo-note{font-size:.88em;margin:0 0 .9rem}
+.eo .eo-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.eo .eo-choices label{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;margin:0;padding:.4rem;border:1px solid var(--eo-edge);border-radius:8px;cursor:pointer;font-size:1em;font-weight:500}
+.eo .eo-choices label:hover{background:var(--eo-soft)}
+.eo .eo-choices label:has(input:checked){border-color:var(--eo-accent);box-shadow:inset 0 0 0 1px var(--eo-accent);font-weight:600}
+.eo input[type=radio],.eo input[type=checkbox]{width:1.1em;height:1.1em;margin:0;flex:none;accent-color:var(--eo-accent)}
+.eo .eo-field{margin:1.1rem 0 1.25rem}
+.eo .eo-card .eo-field{margin:1rem 0 0}
+.eo .eo-field label{display:block;margin:0 0 .4rem;font-size:1em;font-weight:500}
+.eo textarea,.eo input[type=text],.eo-login input{display:block;width:100%;margin:0;padding:.65rem .8rem;font:inherit;font-size:1rem;color:inherit;background:transparent;border:1px solid var(--eo-edge);border-radius:8px;box-shadow:none}
+.eo textarea{min-height:5rem;resize:vertical}
+.eo .eo-check{display:flex;gap:.7rem;align-items:flex-start;margin:1.25rem 0;font-size:1em;font-weight:400;cursor:pointer}
+.eo .eo-check input{margin-top:.3em}
+.eo .eo-todo{margin:0 0 1.5rem;font-size:1em}
+.eo .eo-error,.eo-login .eo-error{margin:.6rem 0 0;font-size:.95em;color:var(--eo-red)}
+.eo .eo-error:empty,.eo-login .eo-error:empty,.eo .eo-status:empty{display:none}
+.eo .eo-status{font-weight:600}
+.eo-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.eo .eo-nav{justify-content:space-between;padding-bottom:3rem}
+.eo .eo-nav .eo-main{margin-left:auto}
+.eo button,.eo-login button,.eo-open{min-height:46px;margin:0;padding:.55rem 1.4rem;font:inherit;font-weight:600;color:inherit;background:transparent;border:1px solid var(--eo-edge);border-radius:8px;cursor:pointer}
+.eo button.eo-main,.eo-login button.eo-main,.eo-open{color:#fff;background:#2B4BE0;border-color:#2B4BE0}
+.eo button:disabled,.eo-login button:disabled{opacity:.6;cursor:default}
+.eo button.eo-link{min-height:0;margin-top:.8rem;padding:.2rem 0;font-weight:500;color:var(--eo-accent);border:0;text-decoration:underline}
+.eo .eo-todo button.eo-link{margin:0}
+.eo :focus-visible,.eo-login :focus-visible,.eo-open:focus-visible{outline:2px solid var(--eo-accent);outline-offset:2px}
+.eo-login{width:min(26rem,calc(100vw - 2rem));padding:1.75rem;border:1px solid var(--eo-line);border-radius:12px;font-size:1rem;line-height:1.55;color:var(--global-text-color,#494e52);background:var(--global-bg-color,#fff)}
+.eo-login::backdrop{background:rgba(0,0,0,.55)}
+.eo-login form{margin:0;padding:0;border:0;background:none}
+.eo-login h2{margin:0 0 .5rem;padding:0;border:0;font-size:1.35em}
+.eo-login p{margin:0 0 1rem;font-size:1em}
+.eo-login label{display:block;margin:1rem 0 .35rem;font-size:1em;font-weight:500}
+.eo-login .eo-actions{margin:1.4rem 0 0}
+@media (max-width:480px){
+  .eo .eo-card{padding:1.1rem 1rem}
+  .eo .eo-choices label{flex-direction:row;gap:.35rem}
+  .eo .eo-periods{grid-template-columns:1fr;gap:0}
+  .eo .eo-periods dd{margin-bottom:.6rem}
+}
