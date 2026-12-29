@@ -5,7 +5,7 @@
    Each section is one step of the form. "periods" lists the time each teacher writes about.
    Change "version" whenever the wording changes, so that each answer is tied to what was reviewed. */
 window.EXPERT_FORM = {
-  version: "v18, Turkish draft 2",
+  version: "v19, Turkish draft 3",
 
   /* Reviews are e-mailed through Web3Forms with the same key as the contact page. */
   accessKey: "8c461ca6-ab9f-4d23-accd-fcb7efe24e05",
@@ -39,19 +39,19 @@ window.EXPERT_FORM = {
       periods: [["2nd-year teacher", "her first weeks at this school"], ["7th-year teacher", "her first year"], ["25th-year teacher", "her first years in her first school"]],
       items: [
         { id: "F1.1", text: "This photograph was taken in … It shows … I chose it because …",
-          tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
+          tr: "Bu fotoğraf … (yer, yıl) çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
         { id: "F1.2", text: "At that time, the school where I worked was … and my students were …",
-          tr: "O dönemde çalıştığım okul … Öğrencilerim ise …" },
-        { id: "F1.3", text: "My teaching at that time was … (describe how you taught and what you thought good English teaching was)",
-          tr: "O dönemde derslerimi … işliyordum. (Nasıl öğrettiğinizi ve o zaman iyi bir İngilizce öğretiminin nasıl olması gerektiğini düşündüğünüzü anlatın.)" },
+          tr: "O dönemde çalıştığım okul … Öğrencilerim …" },
+        { id: "F1.3", text: "My English lessons at that time were like this: … (describe a typical lesson)",
+          tr: "O dönemde İngilizce derslerim şöyle geçiyordu: … (Tipik bir dersinizi anlatın.)" },
         { id: "F1.4", text: "The most difficult thing for me as an English teacher then was …",
           tr: "O dönemde bir İngilizce öğretmeni olarak beni en çok zorlayan şey şuydu: …" },
         { id: "F1.5", text: "When I faced this, I …",
           tr: "Bu zorlukla karşılaştığımda …" },
-        { id: "F1.6", text: "The person who helped me most was …, because …",
-          tr: "Bana en çok yardımcı olan kişi … oldu, çünkü …" },
-        { id: "F1.7", text: "At that time, I felt …",
-          tr: "O dönemde kendimi … hissediyordum." },
+        { id: "F1.6", text: "When I needed help, I … (If someone helped you, you can write who it was and how.)",
+          tr: "Yardıma ihtiyaç duyduğumda … (Size yardım eden biri olduysa, kim olduğunu ve nasıl yardım ettiğini de yazabilirsiniz.)" },
+        { id: "F1.7", text: "At that time, I saw myself as a teacher like this: … What I felt in those days was …",
+          tr: "O dönemde öğretmen olarak kendimi şöyle görüyordum: … O günlerde hissettiklerim: …" },
         { id: "F1.8", text: "When I look at this photograph again, I …",
           tr: "Bu fotoğrafa yeniden baktığımda …" }
       ]
@@ -63,9 +63,9 @@ window.EXPERT_FORM = {
       periods: [["2nd-year teacher", "the end of her first year"], ["7th-year teacher", "around her third to fifth year"], ["25th-year teacher", "a period in the middle of her career that she sees as a turning point"]],
       items: [
         { id: "F2.1", text: "This photograph was taken in … It shows … I chose it because …",
-          tr: "Bu fotoğraf … çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
-        { id: "F2.2", text: "By that time, my school and my students …",
-          tr: "Bu döneme gelindiğinde okulum ve öğrencilerim …" },
+          tr: "Bu fotoğraf … (yer, yıl) çekildi. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
+        { id: "F2.2", text: "By that time, the way I worked with my students was …",
+          tr: "Bu döneme gelindiğinde öğrencilerimle çalışma biçimim şöyleydi: …" },
         { id: "F2.3", text: "Compared with the beginning, the biggest differences in my teaching were …",
           tr: "Başlangıçla karşılaştırdığımda, öğretimimdeki en büyük farklar şunlardı: …" },
         { id: "F2.4", text: "Something I had stopped doing by then was …, because …",
@@ -73,9 +73,7 @@ window.EXPERT_FORM = {
         { id: "F2.5", text: "A problem I was still working on was …",
           tr: "Hâlâ üzerinde çalıştığım bir sorun şuydu: …" },
         { id: "F2.6", text: "What made this period important for me was …",
-          tr: "Bu dönemi benim için önemli kılan şey şuydu: …" },
-        { id: "F2.7", text: "When I look at this photograph again, I …",
-          tr: "Bu fotoğrafa yeniden baktığımda …" }
+          tr: "Bu dönemi benim için önemli kılan şey şuydu: …" }
       ]
     },
     {
@@ -84,17 +82,17 @@ window.EXPERT_FORM = {
       description: "The same format, with a third photograph, about the teacher's work now.",
       items: [
         { id: "F3.1", text: "This photograph shows my work now. It shows … I chose it because …",
-          tr: "Bu fotoğraf şu anki işimi gösteriyor. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
-        { id: "F3.2", text: "Something I do now as a teacher that I did not do at the beginning is …",
-          tr: "Bugün bir öğretmen olarak yaptığım ama başlangıçta yapmadığım bir şey şu: …" },
+          tr: "Bu fotoğraf şu anki öğretmenliğimi gösteriyor. Fotoğrafta … görülüyor. Bu fotoğrafı seçtim, çünkü …" },
+        { id: "F3.2", text: "Something I do differently now from when I started, or still do in the same way, is …",
+          tr: "Başladığım zamana göre şu anda farklı yaptığım ya da hâlâ aynı şekilde yaptığım bir şey şu: …" },
         { id: "F3.3", text: "A problem in my teaching that I am still working on is …",
           tr: "Öğretimimde hâlâ üzerinde çalıştığım bir sorun şu: …" },
-        { id: "F3.4", text: "Something in my school that I see as a limitation is …, and what I do about it is …",
-          tr: "Okulumda bir sınırlılık olarak gördüğüm bir şey şu: … Bu konuda yaptığım şey ise şu: …" },
+        { id: "F3.4", text: "Something in my school that limits me is … What I do about it, if anything, is …",
+          tr: "Okulumda beni kısıtlayan bir şey şu: … Bu konuda yaptığım bir şey varsa, o da şu: …" },
         { id: "F3.5", text: "When I compare the three photographs, what I realise is …",
           tr: "Üç fotoğrafı karşılaştırdığımda fark ettiğim şey şu: …" },
-        { id: "F3.6", text: "2nd-year teacher: I think this school is making me a teacher who … / 7th-year and 25th-year teachers: My first years in a school like that made me a teacher who …",
-          tr: "2. yılındaki öğretmen: Bence bu okul beni … bir öğretmen yapıyor. / 7. ve 25. yılındaki öğretmenler: Böyle bir okulda geçirdiğim ilk yıllar beni … bir öğretmen yaptı." }
+        { id: "F3.6", text: "2nd-year teacher: When I think about this school and the teacher I am becoming, … / 7th-year and 25th-year teachers: When I think about my first school and the teacher I am now, …",
+          tr: "2. yılındaki öğretmen: Bu okulu ve nasıl bir öğretmen olmaya başladığımı birlikte düşündüğümde … / 7. ve 25. yılındaki öğretmenler: İlk okulumu ve bugün nasıl bir öğretmen olduğumu birlikte düşündüğümde …" }
       ]
     },
     {
@@ -103,17 +101,13 @@ window.EXPERT_FORM = {
       description: "The design has one online interview per teacher, held after the third frame. These questions come first.",
       items: [
         { group: "Opening", id: "I1", text: "How did you come to be an English teacher? Tell me briefly about your teacher education and practicum.",
-          tr: "İngilizce öğretmeni olmaya nasıl karar verdiniz, bu mesleğe nasıl geldiniz? Öğretmenlik eğitiminizden ve stajınızdan kısaca söz eder misiniz?" },
+          tr: "Nasıl İngilizce öğretmeni oldunuz? Öğretmenlik eğitiminizden ve stajınızdan kısaca söz eder misiniz?" },
         { id: "I2", text: "Tell me the story of your first weeks at your first school. What did you expect, and what did you find?",
           tr: "İlk okulunuzdaki ilk haftalarınızı anlatır mısınız? Ne bekliyordunuz, neyle karşılaştınız?", note: "Ecological dimension; research question 2" },
-        { group: "The photographs and frames (asked for each photograph in turn)", id: "I3", text: "Can you tell me more about this photograph? When and where was it taken, and why did you choose it?",
-          tr: "Bu fotoğraf hakkında biraz daha bilgi verir misiniz? Ne zaman ve nerede çekildi, neden bu fotoğrafı seçtiniz?" },
-        { id: "I4", text: "Think back to the time this photograph was taken. What was happening in your teaching then? What were you thinking and feeling?",
-          tr: "Bu fotoğrafın çekildiği zamanı düşünün. O sırada öğretmenliğinizde neler oluyordu? Neler düşünüyor, neler hissediyordunuz?" },
-        { id: "I5", text: "In your frame you wrote “[quote from the frame]”. Can you tell me more about that? [Two to four follow-ups prepared from each frame.]",
-          tr: "Çerçevede “[çerçeveden alıntı]” yazmışsınız. Bunu biraz daha anlatır mısınız? [Her çerçeve için iki ila dört devam sorusu hazırlanır.]" },
-        { id: "I6", text: "When you look at this photograph now, how do you see that period?",
-          tr: "Şimdi bu fotoğrafa baktığınızda o dönemi nasıl görüyorsunuz?" }
+        { group: "The photographs and frames (asked for each photograph in turn)", id: "I5", text: "In your text you wrote “[quote]”. Can you tell me more about that? [Two to four follow-ups prepared from each frame.]",
+          tr: "Yazdığınız metinde “[alıntı]” demişsiniz. Bunu biraz daha anlatır mısınız? [Her metin için iki ila dört devam sorusu hazırlanır.]" },
+        { id: "I4", text: "Think of one lesson from the time of this photograph that you remember well. What happened? What were you thinking and feeling? (For the third photograph: a recent lesson.)",
+          tr: "Bu fotoğrafın ait olduğu dönemden iyi hatırladığınız bir dersi düşünün. Neler oldu? O sırada neler düşünüp hissettiniz? (Üçüncü fotoğraf için: yakın zamanda yaptığınız bir ders.)" }
       ]
     },
     {
@@ -121,24 +115,30 @@ window.EXPERT_FORM = {
       title: "Interview: school, problems and closing",
       description: "The same interview would continue with these questions.",
       items: [
-        { group: "The school and community", id: "I7", text: "Who helped you learn to teach there, and who made it harder? Think of your mentor, colleagues, administrators, parents and students.",
-          tr: "Orada öğretmenliği öğrenmenize kimler yardımcı oldu, kimler bunu zorlaştırdı? Danışman öğretmeninizi, meslektaşlarınızı, yöneticileri, velileri ve öğrencileri düşünün.", note: "Ecological dimension; research question 2" },
+        { group: "The school and community", id: "I7", text: "Who helped you learn to teach in your first school? And who or what made it harder? [Probes, only if needed: mentor, colleagues, administrators, parents, students.]",
+          tr: "İlk okulunuzda öğretmenliği öğrenmenize kimler yardımcı oldu? Peki bunu kimler ya da neler zorlaştırdı? [Gerekirse ipucu olarak: danışman öğretmen, meslektaşlar, yöneticiler, veliler, öğrenciler.]", note: "Ecological dimension; research question 2" },
+        { id: "I17", text: "What formal support did you receive in your first years, such as the induction programme, seminars or courses? What did it give you, and what did it not?",
+          tr: "İlk yıllarınızda aday öğretmen yetiştirme programı, seminer ya da kurs gibi hangi resmî destekleri aldınız? Bunlar size neler kazandırdı, neler kazandırmadı?", note: "Ecological dimension; research question 2" },
         { id: "I8", text: "When you started, how did the way things were done at the school compare with how you wanted to teach? What did you do?",
-          tr: "Göreve başladığınızda okuldaki işleyiş, sizin öğretmek istediğiniz biçimle ne kadar örtüşüyordu? Siz ne yaptınız?", note: "Ecological dimension; adapting to the school culture" },
-        { id: "I9", text: "What was it like to teach English to these students? How did you decide when to use English and when to use Turkish or other languages?",
-          tr: "Bu öğrencilere İngilizce öğretmek nasıl bir deneyimdi? Ne zaman İngilizce, ne zaman Türkçe veya başka diller kullanacağınıza nasıl karar veriyordunuz?", note: "Specific to language teaching" },
+          tr: "Göreve başladığınızda okuldaki işleyiş, sizin öğretmek istediğiniz biçimle karşılaştırıldığında nasıldı? Siz ne yaptınız?", note: "Ecological dimension; adapting to the school culture" },
+        { id: "I9", text: "What was it like to teach English to your students in your first school?",
+          tr: "İlk okulunuzda öğrencilerinize İngilizce öğretmek nasıl bir deneyimdi?", note: "Specific to language teaching" },
+        { id: "I18", text: "How did you decide when to use English, Turkish or other languages in your lessons? Can you give an example?",
+          tr: "Derslerinizde ne zaman İngilizce, ne zaman Türkçe ya da başka diller kullanacağınıza nasıl karar veriyordunuz? Bir örnek verebilir misiniz?", note: "Specific to language teaching" },
+        { id: "I19", text: "How did you feel about your own English when you started teaching, and how do you feel about it now?",
+          tr: "Öğretmenliğe başladığınızda kendi İngilizceniz hakkında neler hissediyordunuz? Şimdi neler hissediyorsunuz?", note: "Knowledge and skills dimension; specific to language teaching" },
         { group: "Relating to problems and constraints", id: "I10", text: "Think of a problem in your teaching that you keep working on. How do you deal with it? (7th-year and 25th-year teachers only: How has your way of dealing with it changed over the years?)",
-          tr: "Öğretiminizde üzerinde çalışmaya devam ettiğiniz bir sorunu düşünün. Bu sorunla nasıl başa çıkıyorsunuz? (Yalnızca 7. ve 25. yılındaki öğretmenlere: Bu sorunla başa çıkma biçiminiz yıllar içinde nasıl değişti?)" },
-        { id: "I11", text: "Which parts of your teaching have become routine? Do you ever question them? Can you give an example?",
-          tr: "Öğretiminizin hangi yönleri rutin hâline geldi? Bunları sorguladığınız olur mu? Bir örnek verebilir misiniz?", note: "Reinvestment and “problematising the unproblematic” (Tsui)" },
-        { id: "I12", text: "Is there a constraint in your school that you have found a way to work with or around? Is there one you have come to accept?",
-          tr: "Okulunuzda, içinde çalışmanın veya aşmanın bir yolunu bulduğunuz bir kısıtlama var mı? Zamanla kabullendiğiniz bir kısıtlama var mı?", note: "“Situated possibilities” (Tsui)" },
+          tr: "Öğretiminizde üzerinde çalışmaya devam ettiğiniz bir sorunu düşünün. Bu sorun için neler yapıyorsunuz? (Yalnızca 7. ve 25. yılındaki öğretmenlere: Bu sorun için yaptıklarınız yıllar içinde nasıl değişti?)" },
+        { id: "I11", text: "What do you now do in your teaching almost without thinking about it? When did you last change one of these things, and why?",
+          tr: "Öğretmenliğinizde artık neredeyse hiç düşünmeden yaptığınız şeyler neler? Bunlardan birini en son ne zaman değiştirdiniz, neden?", note: "Reinvestment and “problematising the unproblematic” (Tsui)" },
+        { id: "I12", text: "Tell me about something in your school that limits you but that you have found a way around. Is there also something you have come to accept?",
+          tr: "Okulunuzda sizi kısıtlayan ama bir çözüm bulduğunuz bir durumu anlatır mısınız? Zamanla kabullendiğiniz bir durum da var mı?", note: "“Situated possibilities” (Tsui)" },
         { id: "I13", text: "When something does not work in a lesson, what do you usually think is the reason?",
           tr: "Derste bir şey yolunda gitmediğinde, bunun nedeninin genellikle ne olduğunu düşünürsünüz?", note: "Attribution of difficulty" },
         { group: "Closing", id: "I14", text: "7th-year and 25th-year teachers: Looking back now, what did your first years in that school make of you as a teacher? / 2nd-year teacher: What do you think your first years in this school are making of you as a teacher?",
           tr: "7. ve 25. yılındaki öğretmenler: Bugünden geriye baktığınızda, o okuldaki ilk yıllarınız sizi nasıl bir öğretmen yaptı? / 2. yılındaki öğretmen: Bu okuldaki ilk yıllarınızın sizi nasıl bir öğretmen yaptığını düşünüyorsunuz?" },
-        { id: "I15", text: "How did choosing the photographs and completing the frames affect what you remembered or how you see your work? Was there a photograph you wanted to use but did not have, or chose not to send?",
-          tr: "Fotoğrafları seçmek ve çerçeveleri tamamlamak, hatırladıklarınızı veya işinize bakışınızı nasıl etkiledi? Kullanmak isteyip de elinizde olmayan veya göndermemeyi tercih ettiğiniz bir fotoğraf var mıydı?" },
+        { id: "I15", text: "How did choosing the photographs and writing the texts affect what you remembered? / Was there a photograph you wanted to use but did not have, or chose not to send?",
+          tr: "Fotoğrafları seçmek ve metinleri yazmak, hatırladıklarınızı nasıl etkiledi? / Kullanmak isteyip de elinizde olmayan ya da göndermemeyi seçtiğiniz bir fotoğraf oldu mu?" },
         { id: "I16", text: "Is there anything I did not ask that you would like to add?",
           tr: "Sormadığım ama eklemek istediğiniz bir şey var mı?" }
       ]
