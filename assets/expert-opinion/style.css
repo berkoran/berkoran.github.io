@@ -27,14 +27,12 @@ html[data-theme=dark] :is(.eo,.eo-login,.eo-open){--eo-line:#3a3d42;--eo-edge:#8
 .eo .eo-choices label{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;margin:0;padding:.4rem;border:1px solid var(--eo-edge);border-radius:8px;cursor:pointer;font-size:1em;font-weight:500}
 .eo .eo-choices label:hover{background:var(--eo-soft)}
 .eo .eo-choices label:has(input:checked){border-color:var(--eo-accent);box-shadow:inset 0 0 0 1px var(--eo-accent);font-weight:600}
-.eo input[type=radio],.eo input[type=checkbox]{width:1.1em;height:1.1em;margin:0;flex:none;accent-color:var(--eo-accent)}
+.eo input[type=radio]{width:1.1em;height:1.1em;margin:0;flex:none;accent-color:var(--eo-accent)}
 .eo .eo-field{margin:1.1rem 0 1.25rem}
 .eo .eo-card .eo-field{margin:1rem 0 0}
 .eo .eo-field label{display:block;margin:0 0 .4rem;font-size:1em;font-weight:500}
 .eo textarea,.eo input[type=text],.eo-login input{display:block;width:100%;margin:0;padding:.65rem .8rem;font:inherit;font-size:1rem;color:inherit;background:transparent;border:1px solid var(--eo-edge);border-radius:8px;box-shadow:none}
 .eo textarea{min-height:5rem;resize:vertical}
-.eo .eo-check{display:flex;gap:.7rem;align-items:flex-start;margin:1.25rem 0;font-size:1em;font-weight:400;cursor:pointer}
-.eo .eo-check input{margin-top:.3em}
 .eo .eo-todo{margin:0 0 1.5rem;font-size:1em}
 .eo .eo-error,.eo-login .eo-error{margin:.6rem 0 0;font-size:.95em;color:var(--eo-red)}
 .eo .eo-error:empty,.eo-login .eo-error:empty,.eo .eo-status:empty{display:none}
