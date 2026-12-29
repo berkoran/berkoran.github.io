@@ -32,11 +32,13 @@ TESOL
       <img class="logo-light" src="/images/logo-bartin.png" alt="Bartın Üniversitesi">
       <img class="logo-dark" src="/images/logo-bartin-dark.png" alt="Bartın Üniversitesi">
       <span class="aff-cap">Araştırma Görevlisi</span>
+      <span class="aff-years">2023–devam</span>
     </a>
     <a href="https://www.anadolu.edu.tr" title="Anadolu Üniversitesi: Doktora Öğrencisi, İngiliz Dili Eğitimi" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-anadolu.png" alt="Anadolu Üniversitesi">
       <img class="logo-dark" src="/images/logo-anadolu-dark.png" alt="Anadolu Üniversitesi">
       <span class="aff-cap">Doktora Öğrencisi</span>
+      <span class="aff-years">2026–devam</span>
     </a>
   </div>
 </div>
@@ -47,20 +49,24 @@ TESOL
     <a href="https://olemiss.edu" title="University of Mississippi: Fulbright FLTA Bursiyeri" target="_blank" rel="noopener">
       <img src="/images/logo-olemiss.png" alt="University of Mississippi">
       <span class="aff-cap">Fulbright FLTA Bursiyeri</span>
+      <span class="aff-years">2025–2026</span>
     </a>
     <a href="https://uludag.edu.tr" title="Bursa Uludağ Üniversitesi: İngiliz Dili Eğitimi Lisans ve Yüksek Lisans" target="_blank" rel="noopener">
       <img src="/images/logo-uludag.png" alt="Bursa Uludağ Üniversitesi">
       <span class="aff-cap">Lisans ve Yüksek Lisans</span>
+      <span class="aff-years">2018–2025</span>
     </a>
     <a href="https://www.kp.dk" title="Københavns Professionshøjskole: Erasmus+ Hareketliliği" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-kp.png" alt="Københavns Professionshøjskole">
       <img class="logo-dark" src="/images/logo-kp-dark.png" alt="Københavns Professionshøjskole">
       <span class="aff-cap">Erasmus+ Hareketliliği</span>
+      <span class="aff-years">2019–2020</span>
     </a>
     <a href="https://www.halla.ac.kr" title="Halla Üniversitesi: Kısa Süreli Program" target="_blank" rel="noopener">
       <img class="logo-light" src="/images/logo-halla.png" alt="Halla Üniversitesi">
       <img class="logo-dark" src="/images/logo-halla-dark.png" alt="Halla Üniversitesi">
       <span class="aff-cap">Kısa Süreli Program</span>
+      <span class="aff-years">2024</span>
     </a>
   </div>
 </div>
