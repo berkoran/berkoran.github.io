@@ -6,7 +6,7 @@
    Each section is one step of the form. "periods" lists the time each teacher writes about.
    Change "version" whenever the wording changes, so that each answer is tied to what was reviewed. */
 window.EXPERT_FORM = {
-  version: "Round 2, Turkish draft 5",
+  version: "Round 2.1, Turkish draft 6",
 
   /* Reviews are e-mailed through Web3Forms with the same key as the contact page. */
   accessKey: "8c461ca6-ab9f-4d23-accd-fcb7efe24e05",
@@ -22,7 +22,7 @@ window.EXPERT_FORM = {
     title: "About the study",
     paragraphs: [
       "The instruments are designed for three teachers of English as a foreign language, in their 2nd, 7th and 25th years, who began teaching in schools serving disadvantaged communities in Türkiye. The focus is on how their professional identities as English teachers form there, and on how they see themselves today.",
-      "The design has three parts for each teacher: a short background form, three photo-narrative frames sent one at a time by e-mail, and one online interview. In each frame, the teacher chooses a photograph and completes sentence starters about it. All parts are designed to be used in Turkish.",
+      "The design has three parts for each teacher: a short background form, three photo-narrative frames sent one at a time by e-mail, and one online interview. In each frame, the teacher chooses a photograph and writes a story about it with the help of sentence starters. All parts are designed to be used in Turkish.",
       "The framework is Kelchtermans's (2009) work on how teachers understand themselves: their self-image, their self-esteem, what they see as their task, why they teach and how they see their future. It also covers their beliefs about teaching and their vulnerability to conditions they do not control."
     ],
     questions: [
@@ -35,10 +35,10 @@ window.EXPERT_FORM = {
     {
       id: "F1",
       title: "Frame 1: The beginning",
-      description: "In this frame, a teacher completes these sentences about one photograph. They appear as one connected paragraph, in this order.",
+      description: "In this frame, a teacher writes a connected story about one photograph, using these sentences as a guide. They appear as one paragraph, in this order.",
       instructions: {
-        text: "This study explores how English teachers who began their careers in schools serving disadvantaged communities tell the story of their first years and see themselves as teachers. In this frame, please write about [topic of the frame]. Choose one photograph from that period and complete the sentences so that together they form a connected story. Write as much as you like after each starter. Please avoid photographs in which students can be identified. Please do not write the names of schools, places or people; a general phrase such as “my classroom” is enough. Your answers will not be shared with your school or its administration.",
-        tr: "Bu çalışma, mesleğe dezavantajlı topluluklara hizmet veren okullarda başlayan İngilizce öğretmenlerinin ilk yıllarını nasıl anlattıklarını ve kendilerini öğretmen olarak nasıl gördüklerini incelemektedir. Bu bölümde lütfen [bölümün konusu] hakkında yazın. O dönemden bir fotoğraf seçin ve cümleleri, birlikte bağlantılı bir anlatı oluşturacak biçimde tamamlayın. Her cümle başlangıcından sonra istediğiniz kadar yazabilirsiniz. Lütfen öğrencilerin tanınabileceği fotoğraflar kullanmayın. Okul, yer ve kişi adı yazmayın; “sınıfım” gibi genel bir ifade yeterlidir. Yanıtlarınız okulunuzla veya okul idaresiyle paylaşılmayacaktır."
+        text: "This study explores how English teachers who began their careers in schools serving disadvantaged communities tell the story of their first years and see themselves as teachers. In this frame, please write about [topic of the frame]. Choose one photograph from that period and write a connected story about it. Use the sentences to help you tell your story. You do not have to complete every one, and you can write more where you have more to say. Please avoid photographs in which students can be identified. Please do not write the names of schools, places or people; a general phrase such as “my classroom” is enough. Your answers will not be shared with your school or its administration.",
+        tr: "Bu çalışma, mesleğe dezavantajlı topluluklara hizmet veren okullarda başlayan İngilizce öğretmenlerinin ilk yıllarını nasıl anlattıklarını ve kendilerini öğretmen olarak nasıl gördüklerini incelemektedir. Bu bölümde lütfen [bölümün konusu] hakkında yazın. O dönemden bir fotoğraf seçin ve onunla ilgili bağlantılı bir anlatı yazın. Cümleleri, anlatınızı oluşturmanıza yardımcı olması için kullanın. Hepsini tamamlamak zorunda değilsiniz; anlatacak daha çok şeyiniz olan yerlerde daha uzun yazabilirsiniz. Lütfen öğrencilerin tanınabileceği fotoğraflar kullanmayın. Okul, yer ve kişi adı yazmayın; “sınıfım” gibi genel bir ifade yeterlidir. Yanıtlarınız okulunuzla veya okul idaresiyle paylaşılmayacaktır."
       },
       periods: [["2nd-year teacher", "her first weeks at this school"], ["7th-year teacher", "her first year"], ["25th-year teacher", "her first years in her first school"]],
       items: [
@@ -74,8 +74,8 @@ window.EXPERT_FORM = {
           tr: "Başlangıçla karşılaştırdığımda, öğretimim …" },
         { id: "F2.4", text: "Something I had stopped doing by then was …, because …",
           tr: "Bu dönemde artık yapmayı bıraktığım bir şey şuydu: … Bunu bırakmıştım, çünkü …" },
-        { id: "F2.5", text: "A problem I was still working on was …",
-          tr: "Hâlâ üzerinde çalıştığım bir sorun şuydu: …" },
+        { id: "F2.8", text: "Something I was proud of by then was …",
+          tr: "Bu dönemde gurur duyduğum bir şey şuydu: …" },
         { id: "F2.6", text: "What made this period important for me was …",
           tr: "Bu dönemi benim için önemli kılan şey şuydu: …" }
       ]
