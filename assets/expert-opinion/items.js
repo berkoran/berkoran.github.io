@@ -27,7 +27,7 @@ window.EXPERT_FORM = {
     ],
     questions: [
       "How do three EFL teachers narrate the formation of their identities as English teachers during their novice years in disadvantaged schools?",
-      "How do they narrate their identities as English teachers today, in light of their novice years?"
+      "How do the teachers understand themselves as English teachers today in relation to their early experiences in these schools?"
     ]
   },
 
